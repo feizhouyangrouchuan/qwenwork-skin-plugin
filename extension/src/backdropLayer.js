@@ -80,9 +80,9 @@
   let motionErrorSrc = '';
   let motionFallback = '';
   let motionListenersBound = false;
-  const watchdog = { timer: 0, total: 0, dropped: 0, bad: 0 };
+  const watchdog = { timer: 0, total: 0, dropped: 0, bad: 0, retryTimer: 0 };
   const WATCHDOG_INTERVAL_MS = 10000;
-  const WATCHDOG_DROP_RATE = 0.15;
+  const WATCHDOG_DROP_RATE = 0.35;
   let mascotLineIdx = 0;
   let mascotBubbleTimer = 0;
   let activeFallbackIntroAbort = null;
@@ -1383,10 +1383,19 @@
       watchdog.dropped = q.droppedVideoFrames;
       if (total < 24 || dropped < 0) return; // paused most of the window, or counters reset with a new src
       watchdog.bad = dropped / total > WATCHDOG_DROP_RATE ? watchdog.bad + 1 : 0;
-      if (watchdog.bad >= 2) {
-        // this machine cannot keep up: stay on the poster for the rest of the session
+      if (watchdog.bad >= 3) {
+        // Sustained decode struggle: rest on the poster for a while, then retry once.
+        // (Startup frame bursts right after injection used to trip this permanently.)
         motionFallback = 'dropped-frames';
         syncMotion();
+        clearTimeout(watchdog.retryTimer);
+        watchdog.retryTimer = setTimeout(() => {
+          watchdog.retryTimer = 0;
+          if (motionFallback === 'dropped-frames') {
+            motionFallback = '';
+            syncMotion();
+          }
+        }, 90 * 1000);
       }
     }, WATCHDOG_INTERVAL_MS);
   }
