@@ -744,7 +744,7 @@
     }
     @keyframes qw-breathe {
       0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.018) translateY(-0.35%); }
+      50% { transform: scale(1.008) translateY(-0.18%); }
     }
     .qw-layer-atmos {
       transform: translate3d(calc(var(--px) * -24px), calc(var(--py) * -14px), 0);
@@ -795,19 +795,19 @@
       bottom: 0;
       left: 52%;
       right: 0;
-      background: linear-gradient(105deg, transparent 38%, rgba(255, 255, 255, 0.45) 48%, rgba(255, 255, 255, 0) 58%) no-repeat;
+      background: linear-gradient(105deg, transparent 38%, rgba(255, 255, 255, 0.26) 48%, rgba(255, 255, 255, 0) 58%) no-repeat;
       background-size: 260% 100%;
       background-position: 140% 0;
       mix-blend-mode: soft-light;
       opacity: 0;
       -webkit-mask-image: radial-gradient(48% 60% at 62% 42%, #000 30%, transparent 75%);
       mask-image: radial-gradient(48% 60% at 62% 42%, #000 30%, transparent 75%);
-      animation: qw-sheen 12s ease-in-out infinite 2s;
+      animation: qw-sheen 26s ease-in-out infinite 2s;
     }
     @keyframes qw-sheen {
       0%, 70% { background-position: 140% 0; opacity: 0; }
-      72% { opacity: 0.85; }
-      88% { background-position: -40% 0; opacity: 0.85; }
+      72% { opacity: 0.32; }
+      88% { background-position: -40% 0; opacity: 0.32; }
       92%, 100% { opacity: 0; background-position: -40% 0; }
     }
     .qw-scrim {
@@ -1512,6 +1512,14 @@
     }
 
     ensureMounted();
+    // Hot code update (daemon re-inject after teardown): ensureMounted() reuses the existing
+    // shadow hosts, so refresh the style blocks to pick up any patched CSS (e.g. calmer sheen).
+    {
+      const bSt = backdropHost.shadowRoot && backdropHost.shadowRoot.querySelector('style');
+      if (bSt && bSt.textContent !== BACKDROP_CSS) bSt.textContent = BACKDROP_CSS;
+      const fSt = fxHost.shadowRoot && fxHost.shadowRoot.querySelector('style');
+      if (fSt && fSt.textContent !== FX_CSS) fSt.textContent = FX_CSS;
+    }
     enabled = true;
     currentSkin = skin;
     currentTuning = tuning || skin.defaults || {};

@@ -1993,13 +1993,16 @@ html[${SKIN_ATTR}][${SURFACE_ATTR}="settings"] .ant-tooltip-inner {
       }
     }
 
-    // Remove stale tags ONLY on visible/detached elements; preserve tags on hidden inactive tabs (zero flicker on switch back!)
+    // Remove stale tags ONLY on detached or collapsed elements. React re-renders can momentarily
+    // swap a shell's solid background for a transparent/animated one; untagging a still-visible
+    // shell here would flash its native color until the next scan re-tags it (visible flicker).
+    // Keeping the tag on any visible element is safe: canvas = transparent, sidebar/sticky = glass.
     for (const prev of taggedShells) {
       if (!nextTagged.has(prev)) {
         try {
           if (prev.isConnected) {
             const r = prev.getBoundingClientRect();
-            if (r.width === 0 && r.height === 0) {
+            if (r.width > 0 || r.height > 0) {
               nextTagged.add(prev);
               continue;
             }
