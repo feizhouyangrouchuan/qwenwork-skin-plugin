@@ -1,0 +1,84 @@
+{
+  "manifest_version": 3,
+  "name": "千问皮肤工坊 · Qwen Skin Studio",
+  "short_name": "千问换肤",
+  "version": "1.1.0",
+  "description": "千问桌面端专属声明式换肤与开场动画插件：基于语义 Token 零 Hash 类名依赖，支持 2.5D 壁纸、粒子动效与一键回退原版。",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "千问皮肤工坊 (⌘⇧K)",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "commands": {
+    "_execute_action": {
+      "description": "打开千问皮肤快捷弹窗"
+    },
+    "open-skin-settings": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+K",
+        "mac": "Command+Shift+K"
+      },
+      "description": "打开千问完整皮肤设置面板"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.qianwen.com/*",
+        "https://*.qianwen.com/*",
+        "https://*.qianwenai.com/*",
+        "https://tongyi.aliyun.com/*",
+        "https://*.tongyi.com/*",
+        "https://chat.qwen.ai/*"
+      ],
+      "js": [
+        "src/storage.js",
+        "src/mediaRegistry.js",
+        "src/tokenEngine.js",
+        "src/skinPack.js",
+        "src/customSkinStore.js",
+        "src/engines/introEngine.js",
+        "src/engines/ambientEngine.js",
+        "src/backdropLayer.js",
+        "src/updateClient.js",
+        "src/settingsPanel.js",
+        "src/settingsHook.js",
+        "src/content.js"
+      ],
+      "run_at": "document_end",
+      "all_frames": false
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "skins/*",
+        "icons/*",
+        "src/*"
+      ],
+      "matches": [
+        "https://www.qianwen.com/*",
+        "https://*.qianwen.com/*",
+        "https://*.qianwenai.com/*",
+        "https://tongyi.aliyun.com/*",
+        "https://*.tongyi.com/*",
+        "https://chat.qwen.ai/*"
+      ]
+    }
+  ]
+}

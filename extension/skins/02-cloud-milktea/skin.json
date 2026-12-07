@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "cloud-milktea",
+  "order": 4,
+  "name": "云间茶会",
+  "subtitle": "浅色瓷白 · 奶茶热梗",
+  "badge": "日间护眼",
+  "baseGround": "light",
+  "description": "「请全国人民喝奶茶」热梗主题。瓷白浅紫柔光漫开，珍珠与花瓣螺旋聚出 Q 版千问大小姐，清爽高对比度全天候护眼。",
+  "assets": {
+    "wallpaper": "assets/wallpaper.jpg",
+    "introPortrait": "assets/intro-portrait.png",
+    "mascotChibi": "assets/mascot-chibi.png",
+    "mascotFullbody": "assets/mascot-fullbody.png"
+  },
+  "intro": {
+    "style": "milktea",
+    "kicker": "CLOUD MILK-TEA · 云间茶会",
+    "title": "千问大小姐驾到",
+    "subtitle": "LADY QWEN HAS ARRIVED",
+    "line": "「先来一杯灵感奶茶，再一起轻松开工 🧋」",
+    "lineEn": "First a cup of milk tea, then we conquer the day.",
+    "focus": {
+      "x": 0.672,
+      "y": 0.292
+    },
+    "anchor": {
+      "x": 0.505,
+      "y": 0.6
+    }
+  },
+  "defaults": {
+    "wpOpacity": 0.9,
+    "wpBlur": 0,
+    "surfaceOpacity": 0.82,
+    "scrimOpacity": 0.56,
+    "wpPosX": 82,
+    "radiusStyle": "soft",
+    "mascotMode": "none",
+    "mascotOpacity": 0.92,
+    "particles": true,
+    "clickEffects": true,
+    "parallax": true
+  },
+  "particleTheme": {
+    "type": "pearls",
+    "colors": [
+      "#b3a6ff",
+      "#ffc9a6",
+      "#ddd3ff"
+    ],
+    "count": 28
+  },
+  "tokens": {
+    "--ty-theme-primary": "#5b5ce6",
+    "--ty-color-primary": "#5b5ce6",
+    "--ty-text-theme": "#4d4ed8",
+    "--ty-text-link": "#4d4ed8",
+    "--ty-background-base": "#f7f6fc",
+    "--ty-color-bg-base": "#f7f6fc",
+    "--ty-background-primary": "#ffffff",
+    "--ty-background-pc-sidebar": "#eeecf8",
+    "--ty-background-area": "#ffffff",
+    "--ty-background-card": "#ffffff",
+    "--ty-background-answer-card": "#ffffff",
+    "--ty-background-input": "#ffffff",
+    "--ty-background-pop": "#ffffff",
+    "--ty-background-floating": "#ffffff",
+    "--ty-background-menu": "#ffffff",
+    "--ty-background-capsule": "#ffffff",
+    "--ty-background-setting": "#faf9fe",
+    "--ty-background-user-query": "#e9e6ff",
+    "--ty-background-button": "#5b5ce6",
+    "--ty-background-button-hover": "#494ad4",
+    "--ty-background-black-button": "#5b5ce6",
+    "--ty-text-primary": "#1d1f40",
+    "--ty-text-line-base": "#1d1f40",
+    "--ty-color-text-line": "#1d1f40",
+    "--ty-text-secondary": "#474d78",
+    "--ty-text-caption": "#565c82",
+    "--ty-text-on-inverse": "#ffffff",
+    "--ty-line-border": "rgba(91, 92, 230, 0.16)",
+    "--ty-line-capsule": "rgba(91, 92, 230, 0.14)",
+    "--ty-line-heavier": "rgba(91, 92, 230, 0.34)",
+    "--ty-line-theme": "rgba(91, 92, 230, 0.65)",
+    "--ty-background-option-on": "rgba(91, 92, 230, 0.12)",
+    "--ty-background-tag": "rgba(91, 92, 230, 0.09)",
+    "--ty-background-hover": "rgba(91, 92, 230, 0.07)"
+  },
+  "accentPresets": [
+    "#5b5ce6",
+    "#8a63e8",
+    "#b86e3e",
+    "#3588c9",
+    "#cf5282"
+  ],
+  "mascotLines": [
+    "叮咚！请你喝一杯冰镇青花珍珠奶茶 🧋",
+    "浅色高对比度护眼配色，写文档一整天也不累眼～",
+    "按 ⌘⇧K 可以随时切换其它 5 套皮肤或导入自己的皮肤包哦 ✨"
+  ]
+}

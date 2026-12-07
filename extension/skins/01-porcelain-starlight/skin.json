@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "porcelain-starlight",
+  "order": 3,
+  "name": "青花星穹",
+  "subtitle": "蓝金国风 · 暗色旗舰",
+  "badge": "经典旗舰",
+  "baseGround": "dark",
+  "description": "深靛青花星穹 × 鎏金折扇微光，左侧星夜柔和承托文字，千问大小姐优雅执扇陪伴右侧。",
+  "assets": {
+    "wallpaper": "assets/wallpaper.jpg",
+    "introPortrait": "assets/intro-portrait.png",
+    "mascotChibi": "assets/mascot-chibi.png",
+    "mascotFullbody": "assets/mascot-fullbody.png"
+  },
+  "intro": {
+    "style": "porcelain-starlight",
+    "kicker": "PORCELAIN STARLIGHT · 青花星穹",
+    "title": "千问大小姐驾到",
+    "subtitle": "LADY QWEN HAS ARRIVED",
+    "line": "「青花星穹已点亮，今天想一起完成什么大作呢？」",
+    "lineEn": "Starlight & porcelain ready — let's craft something brilliant.",
+    "focus": {
+      "x": 0.686,
+      "y": 0.272
+    },
+    "anchor": {
+      "x": 0.55,
+      "y": 0.42
+    }
+  },
+  "defaults": {
+    "wpOpacity": 0.86,
+    "wpBlur": 0,
+    "surfaceOpacity": 0.8,
+    "scrimOpacity": 0.72,
+    "wpPosX": 82,
+    "radiusStyle": "soft",
+    "mascotMode": "none",
+    "mascotOpacity": 0.9,
+    "particles": true,
+    "clickEffects": true,
+    "parallax": true
+  },
+  "particleTheme": {
+    "type": "stardust",
+    "colors": [
+      "#e5b969",
+      "#8eb4ff",
+      "#ffffff"
+    ],
+    "count": 32
+  },
+  "tokens": {
+    "--ty-theme-primary": "#e5b969",
+    "--ty-color-primary": "#e5b969",
+    "--ty-text-theme": "#e5b969",
+    "--ty-text-link": "#7ba3ff",
+    "--ty-background-base": "#0e1224",
+    "--ty-color-bg-base": "#0e1224",
+    "--ty-background-primary": "#0e1224",
+    "--ty-background-pc-sidebar": "#090c1a",
+    "--ty-background-area": "#141a34",
+    "--ty-background-card": "#161e3d",
+    "--ty-background-answer-card": "#161e3d",
+    "--ty-background-input": "#141c3a",
+    "--ty-background-pop": "#151d3a",
+    "--ty-background-floating": "#151d3a",
+    "--ty-background-menu": "#151d3a",
+    "--ty-background-capsule": "#1a2346",
+    "--ty-background-setting": "#11162c",
+    "--ty-background-user-query": "#222d5a",
+    "--ty-background-button": "#e5b969",
+    "--ty-background-button-hover": "#f0ca7f",
+    "--ty-background-black-button": "#e5b969",
+    "--ty-text-primary": "#f4f6ff",
+    "--ty-text-line-base": "#f4f6ff",
+    "--ty-color-text-line": "#f4f6ff",
+    "--ty-text-secondary": "#c4cee8",
+    "--ty-text-caption": "#94a2c7",
+    "--ty-text-on-inverse": "#101426",
+    "--ty-line-border": "rgba(229, 185, 105, 0.24)",
+    "--ty-line-capsule": "rgba(196, 206, 232, 0.14)",
+    "--ty-line-heavier": "rgba(229, 185, 105, 0.44)",
+    "--ty-line-theme": "rgba(229, 185, 105, 0.72)",
+    "--ty-background-option-on": "rgba(229, 185, 105, 0.16)",
+    "--ty-background-tag": "rgba(229, 185, 105, 0.16)",
+    "--ty-background-hover": "rgba(123, 163, 255, 0.12)"
+  },
+  "accentPresets": [
+    "#e5b969",
+    "#7ba3ff",
+    "#9c8cff",
+    "#5cd6d0",
+    "#f4a27e"
+  ],
+  "mascotLines": [
+    "星穹已点亮，需要大小姐帮你写代码吗？",
+    "放心交给我吧，千问帮我，事半功倍～",
+    "按 ⌘⇧K 可以随时打开皮肤与开场动画设置哦 ✨"
+  ]
+}

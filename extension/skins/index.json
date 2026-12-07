@@ -1,0 +1,750 @@
+{
+  "version": 1,
+  "defaultSkinId": "velvet-veil",
+  "skins": [
+    {
+      "schemaVersion": 1,
+      "id": "velvet-veil",
+      "order": 1,
+      "name": "帘影流光",
+      "subtitle": "紫幔光缝 · 电影暗色",
+      "badge": "默认主打",
+      "baseGround": "dark",
+      "description": "开场：千问大小姐从紫色天鹅绒帘幕后探出身来，一道暖金光缝劈开画面；帘幕扫过之后落在宽屏壁纸上，深紫暗场稳稳托住左侧文字，电影感拉满。",
+      "assets": {
+        "wallpaper": "skins/07-velvet-veil/assets/wallpaper.jpg",
+        "introImage": "skins/07-velvet-veil/assets/intro.jpg",
+        "wallpaperVideo": "skins/07-velvet-veil/assets/wallpaper.mp4",
+        "introVideo": "skins/07-velvet-veil/assets/intro.mp4",
+        "mascotChibi": "skins/07-velvet-veil/assets/mascot-chibi.png",
+        "mascotFullbody": "skins/07-velvet-veil/assets/mascot-fullbody.png"
+      },
+      "intro": {
+        "style": "veil",
+        "bridge": "curtain",
+        "titleAlign": "right",
+        "kicker": "VELVET VEIL · 帘影流光",
+        "title": "千问大小姐驾到",
+        "subtitle": "LADY QWEN HAS ARRIVED",
+        "line": "「帘幕已启，风起了——今天也由大小姐为你掌局。」",
+        "lineEn": "The veil parts. Ready whenever you are.",
+        "focus": {
+          "x": 0.37,
+          "y": 0.44
+        },
+        "anchor": {
+          "x": 0.1,
+          "y": 0.74
+        },
+        "wallpaperFocus": {
+          "x": 0.84,
+          "y": 0.54
+        },
+        "crops": [
+          {
+            "x": 0.69,
+            "y": 0.704,
+            "z": 2.3
+          },
+          {
+            "x": 0.375,
+            "y": 0.713,
+            "z": 2.4
+          },
+          {
+            "x": 0.271,
+            "y": 0.481,
+            "z": 2.7
+          },
+          {
+            "x": 0.477,
+            "y": 0.38,
+            "z": 3.1
+          }
+        ]
+      },
+      "defaults": {
+        "wpOpacity": 0.92,
+        "wpBlur": 0,
+        "surfaceOpacity": 0.8,
+        "scrimOpacity": 0.62,
+        "wpPosX": 60,
+        "radiusStyle": "soft",
+        "mascotMode": "none",
+        "mascotOpacity": 0.9,
+        "particles": true,
+        "clickEffects": true,
+        "parallax": true
+      },
+      "particleTheme": {
+        "type": "stardust",
+        "colors": [
+          "#f3c77a",
+          "#c9b6ff",
+          "#fff1d6"
+        ],
+        "count": 26
+      },
+      "tokens": {
+        "--ty-theme-primary": "#efb862",
+        "--ty-color-primary": "#efb862",
+        "--ty-text-theme": "#f3c77a",
+        "--ty-text-link": "#bfaeff",
+        "--ty-background-base": "#120d1c",
+        "--ty-color-bg-base": "#120d1c",
+        "--ty-background-primary": "#1b1429",
+        "--ty-background-pc-sidebar": "#0d0915",
+        "--ty-background-area": "#1a1328",
+        "--ty-background-card": "#1d162d",
+        "--ty-background-answer-card": "#1b1429",
+        "--ty-background-input": "#1a1328",
+        "--ty-background-pop": "#1a1329",
+        "--ty-background-floating": "#1a1329",
+        "--ty-background-menu": "#171124",
+        "--ty-background-capsule": "#241a37",
+        "--ty-background-setting": "#150f21",
+        "--ty-background-user-query": "#34264e",
+        "--ty-background-button": "#efb862",
+        "--ty-background-button-hover": "#f6c97f",
+        "--ty-background-black-button": "#efb862",
+        "--ty-text-primary": "#f7f1ff",
+        "--ty-text-line-base": "#f7f1ff",
+        "--ty-color-text-line": "#f7f1ff",
+        "--ty-text-secondary": "#d5cae8",
+        "--ty-text-caption": "#a597bd",
+        "--ty-text-on-inverse": "#1b1206",
+        "--ty-line-border": "rgba(239, 184, 98, 0.22)",
+        "--ty-line-capsule": "rgba(191, 174, 255, 0.20)",
+        "--ty-line-heavier": "rgba(239, 184, 98, 0.44)",
+        "--ty-line-theme": "rgba(239, 184, 98, 0.72)",
+        "--ty-background-option-on": "rgba(239, 184, 98, 0.15)",
+        "--ty-background-tag": "rgba(191, 174, 255, 0.16)",
+        "--ty-background-hover": "rgba(191, 174, 255, 0.10)"
+      },
+      "accentPresets": [
+        "#efb862",
+        "#bfaeff",
+        "#e88fb8",
+        "#7fb6ff",
+        "#9be0c8"
+      ],
+      "mascotLines": [
+        "帘子拉开啦，今天也请多指教～",
+        "千问帮我？当然，大小姐随叫随到 ✨",
+        "按 ⌘⇧K 可以随时换回其他皮肤哦"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "porcelain-starlight",
+      "order": 3,
+      "name": "青花星穹",
+      "subtitle": "蓝金国风 · 暗色旗舰",
+      "badge": "经典旗舰",
+      "baseGround": "dark",
+      "description": "深靛青花星穹 × 鎏金折扇微光，左侧星夜柔和承托文字，千问大小姐优雅执扇陪伴右侧。",
+      "assets": {
+        "wallpaper": "skins/01-porcelain-starlight/assets/wallpaper.jpg",
+        "introPortrait": "skins/01-porcelain-starlight/assets/intro-portrait.png",
+        "mascotChibi": "skins/01-porcelain-starlight/assets/mascot-chibi.png",
+        "mascotFullbody": "skins/01-porcelain-starlight/assets/mascot-fullbody.png"
+      },
+      "intro": {
+        "style": "porcelain-starlight",
+        "kicker": "PORCELAIN STARLIGHT · 青花星穹",
+        "title": "千问大小姐驾到",
+        "subtitle": "LADY QWEN HAS ARRIVED",
+        "line": "「青花星穹已点亮，今天想一起完成什么大作呢？」",
+        "lineEn": "Starlight & porcelain ready — let's craft something brilliant.",
+        "focus": {
+          "x": 0.686,
+          "y": 0.272
+        },
+        "anchor": {
+          "x": 0.55,
+          "y": 0.42
+        }
+      },
+      "defaults": {
+        "wpOpacity": 0.86,
+        "wpBlur": 0,
+        "surfaceOpacity": 0.8,
+        "scrimOpacity": 0.72,
+        "wpPosX": 82,
+        "radiusStyle": "soft",
+        "mascotMode": "none",
+        "mascotOpacity": 0.9,
+        "particles": true,
+        "clickEffects": true,
+        "parallax": true
+      },
+      "particleTheme": {
+        "type": "stardust",
+        "colors": [
+          "#e5b969",
+          "#8eb4ff",
+          "#ffffff"
+        ],
+        "count": 32
+      },
+      "tokens": {
+        "--ty-theme-primary": "#e5b969",
+        "--ty-color-primary": "#e5b969",
+        "--ty-text-theme": "#e5b969",
+        "--ty-text-link": "#7ba3ff",
+        "--ty-background-base": "#0e1224",
+        "--ty-color-bg-base": "#0e1224",
+        "--ty-background-primary": "#0e1224",
+        "--ty-background-pc-sidebar": "#090c1a",
+        "--ty-background-area": "#141a34",
+        "--ty-background-card": "#161e3d",
+        "--ty-background-answer-card": "#161e3d",
+        "--ty-background-input": "#141c3a",
+        "--ty-background-pop": "#151d3a",
+        "--ty-background-floating": "#151d3a",
+        "--ty-background-menu": "#151d3a",
+        "--ty-background-capsule": "#1a2346",
+        "--ty-background-setting": "#11162c",
+        "--ty-background-user-query": "#222d5a",
+        "--ty-background-button": "#e5b969",
+        "--ty-background-button-hover": "#f0ca7f",
+        "--ty-background-black-button": "#e5b969",
+        "--ty-text-primary": "#f4f6ff",
+        "--ty-text-line-base": "#f4f6ff",
+        "--ty-color-text-line": "#f4f6ff",
+        "--ty-text-secondary": "#c4cee8",
+        "--ty-text-caption": "#94a2c7",
+        "--ty-text-on-inverse": "#101426",
+        "--ty-line-border": "rgba(229, 185, 105, 0.24)",
+        "--ty-line-capsule": "rgba(196, 206, 232, 0.14)",
+        "--ty-line-heavier": "rgba(229, 185, 105, 0.44)",
+        "--ty-line-theme": "rgba(229, 185, 105, 0.72)",
+        "--ty-background-option-on": "rgba(229, 185, 105, 0.16)",
+        "--ty-background-tag": "rgba(229, 185, 105, 0.16)",
+        "--ty-background-hover": "rgba(123, 163, 255, 0.12)"
+      },
+      "accentPresets": [
+        "#e5b969",
+        "#7ba3ff",
+        "#9c8cff",
+        "#5cd6d0",
+        "#f4a27e"
+      ],
+      "mascotLines": [
+        "星穹已点亮，需要大小姐帮你写代码吗？",
+        "放心交给我吧，千问帮我，事半功倍～",
+        "按 ⌘⇧K 可以随时打开皮肤与开场动画设置哦 ✨"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "cloud-milktea",
+      "order": 4,
+      "name": "云间茶会",
+      "subtitle": "浅色瓷白 · 奶茶热梗",
+      "badge": "日间护眼",
+      "baseGround": "light",
+      "description": "「请全国人民喝奶茶」热梗主题。瓷白浅紫柔光漫开，珍珠与花瓣螺旋聚出 Q 版千问大小姐，清爽高对比度全天候护眼。",
+      "assets": {
+        "wallpaper": "skins/02-cloud-milktea/assets/wallpaper.jpg",
+        "introPortrait": "skins/02-cloud-milktea/assets/intro-portrait.png",
+        "mascotChibi": "skins/02-cloud-milktea/assets/mascot-chibi.png",
+        "mascotFullbody": "skins/02-cloud-milktea/assets/mascot-fullbody.png"
+      },
+      "intro": {
+        "style": "milktea",
+        "kicker": "CLOUD MILK-TEA · 云间茶会",
+        "title": "千问大小姐驾到",
+        "subtitle": "LADY QWEN HAS ARRIVED",
+        "line": "「先来一杯灵感奶茶，再一起轻松开工 🧋」",
+        "lineEn": "First a cup of milk tea, then we conquer the day.",
+        "focus": {
+          "x": 0.672,
+          "y": 0.292
+        },
+        "anchor": {
+          "x": 0.505,
+          "y": 0.6
+        }
+      },
+      "defaults": {
+        "wpOpacity": 0.9,
+        "wpBlur": 0,
+        "surfaceOpacity": 0.82,
+        "scrimOpacity": 0.56,
+        "wpPosX": 82,
+        "radiusStyle": "soft",
+        "mascotMode": "none",
+        "mascotOpacity": 0.92,
+        "particles": true,
+        "clickEffects": true,
+        "parallax": true
+      },
+      "particleTheme": {
+        "type": "pearls",
+        "colors": [
+          "#b3a6ff",
+          "#ffc9a6",
+          "#ddd3ff"
+        ],
+        "count": 28
+      },
+      "tokens": {
+        "--ty-theme-primary": "#5b5ce6",
+        "--ty-color-primary": "#5b5ce6",
+        "--ty-text-theme": "#4d4ed8",
+        "--ty-text-link": "#4d4ed8",
+        "--ty-background-base": "#f7f6fc",
+        "--ty-color-bg-base": "#f7f6fc",
+        "--ty-background-primary": "#ffffff",
+        "--ty-background-pc-sidebar": "#eeecf8",
+        "--ty-background-area": "#ffffff",
+        "--ty-background-card": "#ffffff",
+        "--ty-background-answer-card": "#ffffff",
+        "--ty-background-input": "#ffffff",
+        "--ty-background-pop": "#ffffff",
+        "--ty-background-floating": "#ffffff",
+        "--ty-background-menu": "#ffffff",
+        "--ty-background-capsule": "#ffffff",
+        "--ty-background-setting": "#faf9fe",
+        "--ty-background-user-query": "#e9e6ff",
+        "--ty-background-button": "#5b5ce6",
+        "--ty-background-button-hover": "#494ad4",
+        "--ty-background-black-button": "#5b5ce6",
+        "--ty-text-primary": "#1d1f40",
+        "--ty-text-line-base": "#1d1f40",
+        "--ty-color-text-line": "#1d1f40",
+        "--ty-text-secondary": "#474d78",
+        "--ty-text-caption": "#565c82",
+        "--ty-text-on-inverse": "#ffffff",
+        "--ty-line-border": "rgba(91, 92, 230, 0.16)",
+        "--ty-line-capsule": "rgba(91, 92, 230, 0.14)",
+        "--ty-line-heavier": "rgba(91, 92, 230, 0.34)",
+        "--ty-line-theme": "rgba(91, 92, 230, 0.65)",
+        "--ty-background-option-on": "rgba(91, 92, 230, 0.12)",
+        "--ty-background-tag": "rgba(91, 92, 230, 0.09)",
+        "--ty-background-hover": "rgba(91, 92, 230, 0.07)"
+      },
+      "accentPresets": [
+        "#5b5ce6",
+        "#8a63e8",
+        "#b86e3e",
+        "#3588c9",
+        "#cf5282"
+      ],
+      "mascotLines": [
+        "叮咚！请你喝一杯冰镇青花珍珠奶茶 🧋",
+        "浅色高对比度护眼配色，写文档一整天也不累眼～",
+        "按 ⌘⇧K 可以随时切换其它 5 套皮肤或导入自己的皮肤包哦 ✨"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "neon-cyber",
+      "order": 5,
+      "name": "赛博霓虹",
+      "subtitle": "全息国风 · 机能极客",
+      "badge": "炫酷吸睛",
+      "baseGround": "dark",
+      "description": "矩阵光雨中，青紫激光逐行扫描描边，全息折扇悬浮护航，极客直角与电光青紫点亮未来 AI 工作台。",
+      "assets": {
+        "wallpaper": "skins/03-neon-cyber/assets/wallpaper.jpg",
+        "introPortrait": "skins/03-neon-cyber/assets/intro-portrait.png",
+        "mascotChibi": "skins/03-neon-cyber/assets/mascot-chibi.png",
+        "mascotFullbody": "skins/03-neon-cyber/assets/mascot-fullbody.png"
+      },
+      "intro": {
+        "style": "neon",
+        "kicker": "QWEN.OS // NEON CYBER · 赛博霓虹",
+        "title": "千问大小姐驾到",
+        "subtitle": "LADY QWEN // ONLINE",
+        "line": "「> 神经链路已锁定，今天也帮你搞定一切_」",
+        "lineEn": "> NEURAL LINK LOCKED. ALL SYSTEMS AT YOUR COMMAND_",
+        "focus": {
+          "x": 0.652,
+          "y": 0.29
+        },
+        "anchor": {
+          "x": 0.85,
+          "y": 0.37
+        }
+      },
+      "defaults": {
+        "wpOpacity": 0.88,
+        "wpBlur": 0,
+        "surfaceOpacity": 0.78,
+        "scrimOpacity": 0.72,
+        "wpPosX": 82,
+        "radiusStyle": "sharp",
+        "mascotMode": "none",
+        "mascotOpacity": 0.9,
+        "particles": true,
+        "clickEffects": true,
+        "parallax": true
+      },
+      "particleTheme": {
+        "type": "cyber",
+        "colors": [
+          "#2ef2e2",
+          "#b366ff",
+          "#6cb4ff"
+        ],
+        "count": 32
+      },
+      "tokens": {
+        "--ty-theme-primary": "#2ef2e2",
+        "--ty-color-primary": "#2ef2e2",
+        "--ty-text-theme": "#4cf7e9",
+        "--ty-text-link": "#8ec5ff",
+        "--ty-background-base": "#080a14",
+        "--ty-color-bg-base": "#080a14",
+        "--ty-background-primary": "#101733",
+        "--ty-background-pc-sidebar": "#070a15",
+        "--ty-background-area": "#10152b",
+        "--ty-background-card": "#101733",
+        "--ty-background-answer-card": "#101733",
+        "--ty-background-input": "#0e152e",
+        "--ty-background-pop": "#0e142c",
+        "--ty-background-floating": "#0e142c",
+        "--ty-background-menu": "#0d1328",
+        "--ty-background-capsule": "#141d3d",
+        "--ty-background-setting": "#0c1124",
+        "--ty-background-user-query": "#192856",
+        "--ty-background-button": "#2ef2e2",
+        "--ty-background-button-hover": "#5cf6ea",
+        "--ty-background-black-button": "#2ef2e2",
+        "--ty-text-primary": "#eef7ff",
+        "--ty-text-line-base": "#eef7ff",
+        "--ty-color-text-line": "#eef7ff",
+        "--ty-text-secondary": "#b5cae0",
+        "--ty-text-caption": "#7f98b8",
+        "--ty-text-on-inverse": "#08101c",
+        "--ty-line-border": "rgba(46, 242, 226, 0.24)",
+        "--ty-line-capsule": "rgba(179, 102, 255, 0.24)",
+        "--ty-line-heavier": "rgba(46, 242, 226, 0.48)",
+        "--ty-line-theme": "rgba(46, 242, 226, 0.76)",
+        "--ty-background-option-on": "rgba(46, 242, 226, 0.16)",
+        "--ty-background-tag": "rgba(179, 102, 255, 0.18)",
+        "--ty-background-hover": "rgba(46, 242, 226, 0.10)"
+      },
+      "accentPresets": [
+        "#2ef2e2",
+        "#b366ff",
+        "#4ea8ff",
+        "#ff5ea8",
+        "#6bff95"
+      ],
+      "mascotLines": [
+        "SYSTEM READY // 霓虹神经链路零延迟 ⚡",
+        "全息折扇矩阵上线，今天要攻克哪段架构代码？",
+        "点击页面试试，会炸开青紫赛博星芒哦"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sakura-twilight",
+      "order": 6,
+      "name": "落樱书阁",
+      "subtitle": "暮霞绯粉 · 电影唯美",
+      "badge": "浪漫氛围",
+      "baseGround": "dark",
+      "description": "斜照夕阳逆光，漫天发光樱瓣随风汇聚。暮紫绯粉与丁香蓝发交织出温柔电影感夜间书阁。",
+      "assets": {
+        "wallpaper": "skins/04-sakura-twilight/assets/wallpaper.jpg",
+        "introPortrait": "skins/04-sakura-twilight/assets/intro-portrait.png",
+        "mascotChibi": "skins/04-sakura-twilight/assets/mascot-chibi.png",
+        "mascotFullbody": "skins/04-sakura-twilight/assets/mascot-fullbody.png"
+      },
+      "intro": {
+        "style": "sakura",
+        "kicker": "SAKURA TWILIGHT · 落樱书阁",
+        "title": "千问大小姐驾到",
+        "subtitle": "LADY QWEN HAS ARRIVED",
+        "line": "「暮色温柔，落樱满肩——今晚也要一起闪闪发光。」",
+        "lineEn": "Petals in the twilight — let's make tonight shine.",
+        "focus": {
+          "x": 0.706,
+          "y": 0.282
+        },
+        "anchor": {
+          "x": 0.62,
+          "y": 0.48
+        }
+      },
+      "defaults": {
+        "wpOpacity": 0.88,
+        "wpBlur": 0,
+        "surfaceOpacity": 0.8,
+        "scrimOpacity": 0.68,
+        "wpPosX": 82,
+        "radiusStyle": "soft",
+        "mascotMode": "none",
+        "mascotOpacity": 0.9,
+        "particles": true,
+        "clickEffects": true,
+        "parallax": true
+      },
+      "particleTheme": {
+        "type": "sakura",
+        "colors": [
+          "#ffa8c0",
+          "#ffc9d8",
+          "#f2a6c4"
+        ],
+        "count": 30
+      },
+      "tokens": {
+        "--ty-theme-primary": "#f58fab",
+        "--ty-color-primary": "#f58fab",
+        "--ty-text-theme": "#ffa7bf",
+        "--ty-text-link": "#b9b4ff",
+        "--ty-background-base": "#1a1222",
+        "--ty-color-bg-base": "#1a1222",
+        "--ty-background-primary": "#261a34",
+        "--ty-background-pc-sidebar": "#140d1c",
+        "--ty-background-area": "#23172e",
+        "--ty-background-card": "#261a34",
+        "--ty-background-answer-card": "#241830",
+        "--ty-background-input": "#22162e",
+        "--ty-background-pop": "#21152c",
+        "--ty-background-floating": "#21152c",
+        "--ty-background-menu": "#1d1327",
+        "--ty-background-capsule": "#2c1e3b",
+        "--ty-background-setting": "#1c1226",
+        "--ty-background-user-query": "#3e2652",
+        "--ty-background-button": "#f58fab",
+        "--ty-background-button-hover": "#ffa7bf",
+        "--ty-background-black-button": "#f58fab",
+        "--ty-text-primary": "#fbf0f4",
+        "--ty-text-line-base": "#fbf0f4",
+        "--ty-color-text-line": "#fbf0f4",
+        "--ty-text-secondary": "#dcc6d4",
+        "--ty-text-caption": "#ab92a6",
+        "--ty-text-on-inverse": "#1a0f22",
+        "--ty-line-border": "rgba(245, 143, 171, 0.24)",
+        "--ty-line-capsule": "rgba(185, 180, 255, 0.20)",
+        "--ty-line-heavier": "rgba(245, 143, 171, 0.46)",
+        "--ty-line-theme": "rgba(245, 143, 171, 0.74)",
+        "--ty-background-option-on": "rgba(245, 143, 171, 0.16)",
+        "--ty-background-tag": "rgba(185, 180, 255, 0.18)",
+        "--ty-background-hover": "rgba(245, 143, 171, 0.11)"
+      },
+      "accentPresets": [
+        "#f58fab",
+        "#b9b4ff",
+        "#f3a678",
+        "#e574c4",
+        "#79c2ff"
+      ],
+      "mascotLines": [
+        "绯粉落霞配丁香蓝发，晚风吹进书阁啦 🌸",
+        "灵感来的时候，大小姐一直在这里陪你记录～",
+        "按 ⌘⇧K 可以随时调高或调低落樱粒子效果哦"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ink-jade",
+      "order": 7,
+      "name": "墨韵宣纸",
+      "subtitle": "浅色水墨 · 极简办公",
+      "badge": "高留白极简",
+      "baseGround": "light",
+      "description": "宣纸青墨微染，毛笔干湿笔触绘出淡雅轮廓，朱砂「千问」落印。极简高留白与 16:1 徽墨对比度，重度文字办公首选。",
+      "assets": {
+        "wallpaper": "skins/05-ink-jade/assets/wallpaper.jpg",
+        "introPortrait": "skins/05-ink-jade/assets/intro-portrait.png",
+        "mascotChibi": "skins/05-ink-jade/assets/mascot-chibi.png",
+        "mascotFullbody": "skins/05-ink-jade/assets/mascot-fullbody.png"
+      },
+      "intro": {
+        "style": "ink",
+        "kicker": "INK & JADE · 墨韵宣纸",
+        "title": "千问大小姐驾到",
+        "subtitle": "LADY QWEN HAS ARRIVED",
+        "line": "「青墨微染，素卷舒展，大小姐执笔候君。」",
+        "lineEn": "Ink settled, scroll unfurled — ready to write.",
+        "focus": {
+          "x": 0.736,
+          "y": 0.282
+        },
+        "anchor": {
+          "x": 0.62,
+          "y": 0.52
+        }
+      },
+      "defaults": {
+        "wpOpacity": 0.94,
+        "wpBlur": 0,
+        "surfaceOpacity": 0.84,
+        "scrimOpacity": 0.38,
+        "wpPosX": 82,
+        "radiusStyle": "balanced",
+        "mascotMode": "none",
+        "mascotOpacity": 0.88,
+        "particles": true,
+        "clickEffects": true,
+        "parallax": true
+      },
+      "particleTheme": {
+        "type": "inkgold",
+        "colors": [
+          "#c9a66b",
+          "#d8b97a",
+          "#b08a4a"
+        ],
+        "count": 24
+      },
+      "tokens": {
+        "--ty-theme-primary": "#2e478c",
+        "--ty-color-primary": "#2e478c",
+        "--ty-text-theme": "#2e478c",
+        "--ty-text-link": "#2e478c",
+        "--ty-background-base": "#f5f4ef",
+        "--ty-color-bg-base": "#f5f4ef",
+        "--ty-background-primary": "#fdfcf8",
+        "--ty-background-pc-sidebar": "#ebe8de",
+        "--ty-background-area": "#fcfbf8",
+        "--ty-background-card": "#fdfcf8",
+        "--ty-background-answer-card": "#fdfcf8",
+        "--ty-background-input": "#fdfcf8",
+        "--ty-background-pop": "#fdfcf8",
+        "--ty-background-floating": "#fdfcf8",
+        "--ty-background-menu": "#faf9f4",
+        "--ty-background-capsule": "#fdfcf8",
+        "--ty-background-setting": "#f7f6f1",
+        "--ty-background-user-query": "#e5ebf5",
+        "--ty-background-button": "#2e478c",
+        "--ty-background-button-hover": "#233870",
+        "--ty-background-black-button": "#2e478c",
+        "--ty-text-primary": "#1b1f2a",
+        "--ty-text-line-base": "#1b1f2a",
+        "--ty-color-text-line": "#1b1f2a",
+        "--ty-text-secondary": "#4a5268",
+        "--ty-text-caption": "#545c72",
+        "--ty-text-on-inverse": "#ffffff",
+        "--ty-line-border": "rgba(46, 71, 140, 0.16)",
+        "--ty-line-capsule": "rgba(46, 71, 140, 0.14)",
+        "--ty-line-heavier": "rgba(46, 71, 140, 0.34)",
+        "--ty-line-theme": "rgba(46, 71, 140, 0.66)",
+        "--ty-background-option-on": "rgba(46, 71, 140, 0.12)",
+        "--ty-background-tag": "rgba(194, 59, 38, 0.10)",
+        "--ty-background-hover": "rgba(46, 71, 140, 0.06)"
+      },
+      "accentPresets": [
+        "#2e478c",
+        "#c23b26",
+        "#2f6f68",
+        "#6b5096",
+        "#8f672f"
+      ],
+      "mascotLines": [
+        "极简宣纸留白配 16:1 徽墨对比度，长文写作最舒心 🪭",
+        "开场会落下一枚朱砂「千问」古印哦～",
+        "清茶一盏，案头清朗，今天准备写些什么？"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "amber-atelier",
+      "order": 8,
+      "name": "暖金夜读",
+      "subtitle": "星辰书房 · 暖暗书桌",
+      "badge": "深夜沉浸",
+      "baseGround": "dark",
+      "description": "深夜琥珀萤火光尘聚拢，暖金台灯与浑天仪相伴，酒红胡桃木书房质感营造越夜越沉浸的专注氛围。",
+      "assets": {
+        "wallpaper": "skins/06-amber-atelier/assets/wallpaper.jpg",
+        "introPortrait": "skins/06-amber-atelier/assets/intro-portrait.png",
+        "mascotChibi": "skins/06-amber-atelier/assets/mascot-chibi.png",
+        "mascotFullbody": "skins/06-amber-atelier/assets/mascot-fullbody.png"
+      },
+      "intro": {
+        "style": "amber",
+        "kicker": "AMBER ATELIER · 暖金夜读",
+        "title": "千问大小姐驾到",
+        "subtitle": "LADY QWEN HAS ARRIVED",
+        "line": "「深夜书房的灯已点亮，继续未完的灵感吧。」",
+        "lineEn": "The study lamp is lit — let's chase the midnight spark.",
+        "focus": {
+          "x": 0.712,
+          "y": 0.3
+        },
+        "anchor": {
+          "x": 0.965,
+          "y": 0.48
+        }
+      },
+      "defaults": {
+        "wpOpacity": 0.88,
+        "wpBlur": 0,
+        "surfaceOpacity": 0.8,
+        "scrimOpacity": 0.72,
+        "wpPosX": 82,
+        "radiusStyle": "soft",
+        "mascotMode": "none",
+        "mascotOpacity": 0.9,
+        "particles": true,
+        "clickEffects": true,
+        "parallax": true
+      },
+      "particleTheme": {
+        "type": "embers",
+        "colors": [
+          "#ffb85c",
+          "#ffd88f",
+          "#ff9f43"
+        ],
+        "count": 30
+      },
+      "tokens": {
+        "--ty-theme-primary": "#ebae54",
+        "--ty-color-primary": "#ebae54",
+        "--ty-text-theme": "#f3c476",
+        "--ty-text-link": "#9eb0ff",
+        "--ty-background-base": "#191217",
+        "--ty-color-bg-base": "#191217",
+        "--ty-background-primary": "#281c23",
+        "--ty-background-pc-sidebar": "#130c10",
+        "--ty-background-area": "#231920",
+        "--ty-background-card": "#271c22",
+        "--ty-background-answer-card": "#241920",
+        "--ty-background-input": "#22181f",
+        "--ty-background-pop": "#21171e",
+        "--ty-background-floating": "#21171e",
+        "--ty-background-menu": "#1c1319",
+        "--ty-background-capsule": "#2e2028",
+        "--ty-background-setting": "#1b1318",
+        "--ty-background-user-query": "#3d2a34",
+        "--ty-background-button": "#ebae54",
+        "--ty-background-button-hover": "#f5c476",
+        "--ty-background-black-button": "#ebae54",
+        "--ty-text-primary": "#f8efe6",
+        "--ty-text-line-base": "#f8efe6",
+        "--ty-color-text-line": "#f8efe6",
+        "--ty-text-secondary": "#d6c4b8",
+        "--ty-text-caption": "#a69386",
+        "--ty-text-on-inverse": "#181014",
+        "--ty-line-border": "rgba(235, 174, 84, 0.24)",
+        "--ty-line-capsule": "rgba(248, 239, 230, 0.14)",
+        "--ty-line-heavier": "rgba(235, 174, 84, 0.46)",
+        "--ty-line-theme": "rgba(235, 174, 84, 0.74)",
+        "--ty-background-option-on": "rgba(235, 174, 84, 0.16)",
+        "--ty-background-tag": "rgba(142, 159, 239, 0.18)",
+        "--ty-background-hover": "rgba(235, 174, 84, 0.10)"
+      },
+      "accentPresets": [
+        "#ebae54",
+        "#8e9fef",
+        "#df7d6a",
+        "#68c9a8",
+        "#d48cff"
+      ],
+      "mascotLines": [
+        "酒红暖金的书房质感，越夜越沉浸 🕯",
+        "热茶刚沏好，深夜写代码记得注意休息哦～",
+        "按 ⌘⇧K 可切换任意皮肤或导入你的专属 DIY 皮肤包"
+      ]
+    }
+  ]
+}

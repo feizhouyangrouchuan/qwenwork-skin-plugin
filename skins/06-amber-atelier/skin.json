@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "amber-atelier",
+  "order": 8,
+  "name": "暖金夜读",
+  "subtitle": "星辰书房 · 暖暗书桌",
+  "badge": "深夜沉浸",
+  "baseGround": "dark",
+  "description": "深夜琥珀萤火光尘聚拢，暖金台灯与浑天仪相伴，酒红胡桃木书房质感营造越夜越沉浸的专注氛围。",
+  "assets": {
+    "wallpaper": "assets/wallpaper.jpg",
+    "introPortrait": "assets/intro-portrait.png",
+    "mascotChibi": "assets/mascot-chibi.png",
+    "mascotFullbody": "assets/mascot-fullbody.png"
+  },
+  "intro": {
+    "style": "amber",
+    "kicker": "AMBER ATELIER · 暖金夜读",
+    "title": "千问大小姐驾到",
+    "subtitle": "LADY QWEN HAS ARRIVED",
+    "line": "「深夜书房的灯已点亮，继续未完的灵感吧。」",
+    "lineEn": "The study lamp is lit — let's chase the midnight spark.",
+    "focus": {
+      "x": 0.712,
+      "y": 0.3
+    },
+    "anchor": {
+      "x": 0.965,
+      "y": 0.48
+    }
+  },
+  "defaults": {
+    "wpOpacity": 0.88,
+    "wpBlur": 0,
+    "surfaceOpacity": 0.8,
+    "scrimOpacity": 0.72,
+    "wpPosX": 82,
+    "radiusStyle": "soft",
+    "mascotMode": "none",
+    "mascotOpacity": 0.9,
+    "particles": true,
+    "clickEffects": true,
+    "parallax": true
+  },
+  "particleTheme": {
+    "type": "embers",
+    "colors": [
+      "#ffb85c",
+      "#ffd88f",
+      "#ff9f43"
+    ],
+    "count": 30
+  },
+  "tokens": {
+    "--ty-theme-primary": "#ebae54",
+    "--ty-color-primary": "#ebae54",
+    "--ty-text-theme": "#f3c476",
+    "--ty-text-link": "#9eb0ff",
+    "--ty-background-base": "#191217",
+    "--ty-color-bg-base": "#191217",
+    "--ty-background-primary": "#281c23",
+    "--ty-background-pc-sidebar": "#130c10",
+    "--ty-background-area": "#231920",
+    "--ty-background-card": "#271c22",
+    "--ty-background-answer-card": "#241920",
+    "--ty-background-input": "#22181f",
+    "--ty-background-pop": "#21171e",
+    "--ty-background-floating": "#21171e",
+    "--ty-background-menu": "#1c1319",
+    "--ty-background-capsule": "#2e2028",
+    "--ty-background-setting": "#1b1318",
+    "--ty-background-user-query": "#3d2a34",
+    "--ty-background-button": "#ebae54",
+    "--ty-background-button-hover": "#f5c476",
+    "--ty-background-black-button": "#ebae54",
+    "--ty-text-primary": "#f8efe6",
+    "--ty-text-line-base": "#f8efe6",
+    "--ty-color-text-line": "#f8efe6",
+    "--ty-text-secondary": "#d6c4b8",
+    "--ty-text-caption": "#a69386",
+    "--ty-text-on-inverse": "#181014",
+    "--ty-line-border": "rgba(235, 174, 84, 0.24)",
+    "--ty-line-capsule": "rgba(248, 239, 230, 0.14)",
+    "--ty-line-heavier": "rgba(235, 174, 84, 0.46)",
+    "--ty-line-theme": "rgba(235, 174, 84, 0.74)",
+    "--ty-background-option-on": "rgba(235, 174, 84, 0.16)",
+    "--ty-background-tag": "rgba(142, 159, 239, 0.18)",
+    "--ty-background-hover": "rgba(235, 174, 84, 0.10)"
+  },
+  "accentPresets": [
+    "#ebae54",
+    "#8e9fef",
+    "#df7d6a",
+    "#68c9a8",
+    "#d48cff"
+  ],
+  "mascotLines": [
+    "酒红暖金的书房质感，越夜越沉浸 🕯",
+    "热茶刚沏好，深夜写代码记得注意休息哦～",
+    "按 ⌘⇧K 可切换任意皮肤或导入你的专属 DIY 皮肤包"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "neon-cyber",
+  "order": 5,
+  "name": "赛博霓虹",
+  "subtitle": "全息国风 · 机能极客",
+  "badge": "炫酷吸睛",
+  "baseGround": "dark",
+  "description": "矩阵光雨中，青紫激光逐行扫描描边，全息折扇悬浮护航，极客直角与电光青紫点亮未来 AI 工作台。",
+  "assets": {
+    "wallpaper": "assets/wallpaper.jpg",
+    "introPortrait": "assets/intro-portrait.png",
+    "mascotChibi": "assets/mascot-chibi.png",
+    "mascotFullbody": "assets/mascot-fullbody.png"
+  },
+  "intro": {
+    "style": "neon",
+    "kicker": "QWEN.OS // NEON CYBER · 赛博霓虹",
+    "title": "千问大小姐驾到",
+    "subtitle": "LADY QWEN // ONLINE",
+    "line": "「> 神经链路已锁定，今天也帮你搞定一切_」",
+    "lineEn": "> NEURAL LINK LOCKED. ALL SYSTEMS AT YOUR COMMAND_",
+    "focus": {
+      "x": 0.652,
+      "y": 0.29
+    },
+    "anchor": {
+      "x": 0.85,
+      "y": 0.37
+    }
+  },
+  "defaults": {
+    "wpOpacity": 0.88,
+    "wpBlur": 0,
+    "surfaceOpacity": 0.78,
+    "scrimOpacity": 0.72,
+    "wpPosX": 82,
+    "radiusStyle": "sharp",
+    "mascotMode": "none",
+    "mascotOpacity": 0.9,
+    "particles": true,
+    "clickEffects": true,
+    "parallax": true
+  },
+  "particleTheme": {
+    "type": "cyber",
+    "colors": [
+      "#2ef2e2",
+      "#b366ff",
+      "#6cb4ff"
+    ],
+    "count": 32
+  },
+  "tokens": {
+    "--ty-theme-primary": "#2ef2e2",
+    "--ty-color-primary": "#2ef2e2",
+    "--ty-text-theme": "#4cf7e9",
+    "--ty-text-link": "#8ec5ff",
+    "--ty-background-base": "#080a14",
+    "--ty-color-bg-base": "#080a14",
+    "--ty-background-primary": "#101733",
+    "--ty-background-pc-sidebar": "#070a15",
+    "--ty-background-area": "#10152b",
+    "--ty-background-card": "#101733",
+    "--ty-background-answer-card": "#101733",
+    "--ty-background-input": "#0e152e",
+    "--ty-background-pop": "#0e142c",
+    "--ty-background-floating": "#0e142c",
+    "--ty-background-menu": "#0d1328",
+    "--ty-background-capsule": "#141d3d",
+    "--ty-background-setting": "#0c1124",
+    "--ty-background-user-query": "#192856",
+    "--ty-background-button": "#2ef2e2",
+    "--ty-background-button-hover": "#5cf6ea",
+    "--ty-background-black-button": "#2ef2e2",
+    "--ty-text-primary": "#eef7ff",
+    "--ty-text-line-base": "#eef7ff",
+    "--ty-color-text-line": "#eef7ff",
+    "--ty-text-secondary": "#b5cae0",
+    "--ty-text-caption": "#7f98b8",
+    "--ty-text-on-inverse": "#08101c",
+    "--ty-line-border": "rgba(46, 242, 226, 0.24)",
+    "--ty-line-capsule": "rgba(179, 102, 255, 0.24)",
+    "--ty-line-heavier": "rgba(46, 242, 226, 0.48)",
+    "--ty-line-theme": "rgba(46, 242, 226, 0.76)",
+    "--ty-background-option-on": "rgba(46, 242, 226, 0.16)",
+    "--ty-background-tag": "rgba(179, 102, 255, 0.18)",
+    "--ty-background-hover": "rgba(46, 242, 226, 0.10)"
+  },
+  "accentPresets": [
+    "#2ef2e2",
+    "#b366ff",
+    "#4ea8ff",
+    "#ff5ea8",
+    "#6bff95"
+  ],
+  "mascotLines": [
+    "SYSTEM READY // 霓虹神经链路零延迟 ⚡",
+    "全息折扇矩阵上线，今天要攻克哪段架构代码？",
+    "点击页面试试，会炸开青紫赛博星芒哦"
+  ]
+}

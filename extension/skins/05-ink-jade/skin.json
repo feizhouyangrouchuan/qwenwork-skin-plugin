@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "ink-jade",
+  "order": 7,
+  "name": "墨韵宣纸",
+  "subtitle": "浅色水墨 · 极简办公",
+  "badge": "高留白极简",
+  "baseGround": "light",
+  "description": "宣纸青墨微染，毛笔干湿笔触绘出淡雅轮廓，朱砂「千问」落印。极简高留白与 16:1 徽墨对比度，重度文字办公首选。",
+  "assets": {
+    "wallpaper": "assets/wallpaper.jpg",
+    "introPortrait": "assets/intro-portrait.png",
+    "mascotChibi": "assets/mascot-chibi.png",
+    "mascotFullbody": "assets/mascot-fullbody.png"
+  },
+  "intro": {
+    "style": "ink",
+    "kicker": "INK & JADE · 墨韵宣纸",
+    "title": "千问大小姐驾到",
+    "subtitle": "LADY QWEN HAS ARRIVED",
+    "line": "「青墨微染，素卷舒展，大小姐执笔候君。」",
+    "lineEn": "Ink settled, scroll unfurled — ready to write.",
+    "focus": {
+      "x": 0.736,
+      "y": 0.282
+    },
+    "anchor": {
+      "x": 0.62,
+      "y": 0.52
+    }
+  },
+  "defaults": {
+    "wpOpacity": 0.94,
+    "wpBlur": 0,
+    "surfaceOpacity": 0.84,
+    "scrimOpacity": 0.38,
+    "wpPosX": 82,
+    "radiusStyle": "balanced",
+    "mascotMode": "none",
+    "mascotOpacity": 0.88,
+    "particles": true,
+    "clickEffects": true,
+    "parallax": true
+  },
+  "particleTheme": {
+    "type": "inkgold",
+    "colors": [
+      "#c9a66b",
+      "#d8b97a",
+      "#b08a4a"
+    ],
+    "count": 24
+  },
+  "tokens": {
+    "--ty-theme-primary": "#2e478c",
+    "--ty-color-primary": "#2e478c",
+    "--ty-text-theme": "#2e478c",
+    "--ty-text-link": "#2e478c",
+    "--ty-background-base": "#f5f4ef",
+    "--ty-color-bg-base": "#f5f4ef",
+    "--ty-background-primary": "#fdfcf8",
+    "--ty-background-pc-sidebar": "#ebe8de",
+    "--ty-background-area": "#fcfbf8",
+    "--ty-background-card": "#fdfcf8",
+    "--ty-background-answer-card": "#fdfcf8",
+    "--ty-background-input": "#fdfcf8",
+    "--ty-background-pop": "#fdfcf8",
+    "--ty-background-floating": "#fdfcf8",
+    "--ty-background-menu": "#faf9f4",
+    "--ty-background-capsule": "#fdfcf8",
+    "--ty-background-setting": "#f7f6f1",
+    "--ty-background-user-query": "#e5ebf5",
+    "--ty-background-button": "#2e478c",
+    "--ty-background-button-hover": "#233870",
+    "--ty-background-black-button": "#2e478c",
+    "--ty-text-primary": "#1b1f2a",
+    "--ty-text-line-base": "#1b1f2a",
+    "--ty-color-text-line": "#1b1f2a",
+    "--ty-text-secondary": "#4a5268",
+    "--ty-text-caption": "#545c72",
+    "--ty-text-on-inverse": "#ffffff",
+    "--ty-line-border": "rgba(46, 71, 140, 0.16)",
+    "--ty-line-capsule": "rgba(46, 71, 140, 0.14)",
+    "--ty-line-heavier": "rgba(46, 71, 140, 0.34)",
+    "--ty-line-theme": "rgba(46, 71, 140, 0.66)",
+    "--ty-background-option-on": "rgba(46, 71, 140, 0.12)",
+    "--ty-background-tag": "rgba(194, 59, 38, 0.10)",
+    "--ty-background-hover": "rgba(46, 71, 140, 0.06)"
+  },
+  "accentPresets": [
+    "#2e478c",
+    "#c23b26",
+    "#2f6f68",
+    "#6b5096",
+    "#8f672f"
+  ],
+  "mascotLines": [
+    "极简宣纸留白配 16:1 徽墨对比度，长文写作最舒心 🪭",
+    "开场会落下一枚朱砂「千问」古印哦～",
+    "清茶一盏，案头清朗，今天准备写些什么？"
+  ]
+}

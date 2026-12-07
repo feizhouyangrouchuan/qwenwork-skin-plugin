@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "sakura-twilight",
+  "order": 6,
+  "name": "落樱书阁",
+  "subtitle": "暮霞绯粉 · 电影唯美",
+  "badge": "浪漫氛围",
+  "baseGround": "dark",
+  "description": "斜照夕阳逆光，漫天发光樱瓣随风汇聚。暮紫绯粉与丁香蓝发交织出温柔电影感夜间书阁。",
+  "assets": {
+    "wallpaper": "assets/wallpaper.jpg",
+    "introPortrait": "assets/intro-portrait.png",
+    "mascotChibi": "assets/mascot-chibi.png",
+    "mascotFullbody": "assets/mascot-fullbody.png"
+  },
+  "intro": {
+    "style": "sakura",
+    "kicker": "SAKURA TWILIGHT · 落樱书阁",
+    "title": "千问大小姐驾到",
+    "subtitle": "LADY QWEN HAS ARRIVED",
+    "line": "「暮色温柔，落樱满肩——今晚也要一起闪闪发光。」",
+    "lineEn": "Petals in the twilight — let's make tonight shine.",
+    "focus": {
+      "x": 0.706,
+      "y": 0.282
+    },
+    "anchor": {
+      "x": 0.62,
+      "y": 0.48
+    }
+  },
+  "defaults": {
+    "wpOpacity": 0.88,
+    "wpBlur": 0,
+    "surfaceOpacity": 0.8,
+    "scrimOpacity": 0.68,
+    "wpPosX": 82,
+    "radiusStyle": "soft",
+    "mascotMode": "none",
+    "mascotOpacity": 0.9,
+    "particles": true,
+    "clickEffects": true,
+    "parallax": true
+  },
+  "particleTheme": {
+    "type": "sakura",
+    "colors": [
+      "#ffa8c0",
+      "#ffc9d8",
+      "#f2a6c4"
+    ],
+    "count": 30
+  },
+  "tokens": {
+    "--ty-theme-primary": "#f58fab",
+    "--ty-color-primary": "#f58fab",
+    "--ty-text-theme": "#ffa7bf",
+    "--ty-text-link": "#b9b4ff",
+    "--ty-background-base": "#1a1222",
+    "--ty-color-bg-base": "#1a1222",
+    "--ty-background-primary": "#261a34",
+    "--ty-background-pc-sidebar": "#140d1c",
+    "--ty-background-area": "#23172e",
+    "--ty-background-card": "#261a34",
+    "--ty-background-answer-card": "#241830",
+    "--ty-background-input": "#22162e",
+    "--ty-background-pop": "#21152c",
+    "--ty-background-floating": "#21152c",
+    "--ty-background-menu": "#1d1327",
+    "--ty-background-capsule": "#2c1e3b",
+    "--ty-background-setting": "#1c1226",
+    "--ty-background-user-query": "#3e2652",
+    "--ty-background-button": "#f58fab",
+    "--ty-background-button-hover": "#ffa7bf",
+    "--ty-background-black-button": "#f58fab",
+    "--ty-text-primary": "#fbf0f4",
+    "--ty-text-line-base": "#fbf0f4",
+    "--ty-color-text-line": "#fbf0f4",
+    "--ty-text-secondary": "#dcc6d4",
+    "--ty-text-caption": "#ab92a6",
+    "--ty-text-on-inverse": "#1a0f22",
+    "--ty-line-border": "rgba(245, 143, 171, 0.24)",
+    "--ty-line-capsule": "rgba(185, 180, 255, 0.20)",
+    "--ty-line-heavier": "rgba(245, 143, 171, 0.46)",
+    "--ty-line-theme": "rgba(245, 143, 171, 0.74)",
+    "--ty-background-option-on": "rgba(245, 143, 171, 0.16)",
+    "--ty-background-tag": "rgba(185, 180, 255, 0.18)",
+    "--ty-background-hover": "rgba(245, 143, 171, 0.11)"
+  },
+  "accentPresets": [
+    "#f58fab",
+    "#b9b4ff",
+    "#f3a678",
+    "#e574c4",
+    "#79c2ff"
+  ],
+  "mascotLines": [
+    "绯粉落霞配丁香蓝发，晚风吹进书阁啦 🌸",
+    "灵感来的时候，大小姐一直在这里陪你记录～",
+    "按 ⌘⇧K 可以随时调高或调低落樱粒子效果哦"
+  ]
+}

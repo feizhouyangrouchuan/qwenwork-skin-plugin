@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html class="qwen-root" data-theme="light" data-html-entry="desktop" lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>Qianwen Desktop Extension E2E Harness</title>
+  <style data-source="@ali/qianwen-theme" data-kind="tokens">
+    .qwen-root, :root {
+      --ty-theme-primary: #04f;
+      --ty-background-base: #fff;
+      --ty-background-pc-sidebar: #f7f7f9;
+      --ty-background-primary: #fff;
+      --ty-background-input: #fff;
+      --ty-background-card: #f7f8fa;
+      --ty-background-button: #01f;
+      --ty-background-black-button: #060a26;
+      --ty-text-primary: #060a26;
+      --ty-text-secondary: rgba(6,10,38,0.7);
+      --ty-text-caption: rgba(6,10,38,0.5);
+      --ty-text-on-inverse: #fff;
+      --ty-line-border: rgba(6,10,38,0.08);
+    }
+    html, body, #root {
+      margin: 0; padding: 0; width: 100%; height: 100%;
+      background: var(--ty-background-base);
+      color: var(--ty-text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+    }
+    #root { display: flex; min-height: 100vh; }
+    aside {
+      width: 220px; background: var(--ty-background-pc-sidebar);
+      border-right: 1px solid var(--ty-line-border);
+      padding: 18px 14px; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    main {
+      flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px;
+      background: var(--ty-background-base); position: relative;
+    }
+    .composer-box {
+      width: 640px; padding: 16px; border-radius: 20px;
+      background: var(--ty-background-input); border: 1px solid var(--ty-line-border);
+    }
+    textarea {
+      width: 100%; border: none; outline: none; background: transparent;
+      color: var(--ty-text-primary); font-size: 15px; resize: none;
+    }
+    .send-btn {
+      float: right; width: 34px; height: 34px; border-radius: 50%; border: none;
+      background: var(--ty-background-black-button); color: var(--ty-text-on-inverse); cursor: pointer;
+    }
+    .account-btn {
+      padding: 8px 10px; border-radius: 10px; border: 1px solid var(--ty-line-border);
+      background: transparent; color: var(--ty-text-primary); cursor: pointer; text-align: left;
+    }
+    .popover-menu {
+      position: fixed; left: 16px; bottom: 64px; width: 200px; padding: 8px;
+      border-radius: 12px; background: var(--ty-background-card); border: 1px solid var(--ty-line-border);
+      display: none; flex-direction: column; gap: 4px; z-index: 999;
+    }
+    .popover-menu.open { display: flex; }
+    .popover-menu button {
+      padding: 8px 10px; border: none; background: transparent; color: var(--ty-text-primary);
+      text-align: left; border-radius: 8px; cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="root">
+    <aside>
+      <div>
+        <h2 style="margin:0 0 16px">千问</h2>
+        <div>+ 新对话</div>
+        <div style="margin-top:8px;color:var(--ty-text-secondary)">云空间</div>
+        <div style="margin-top:8px;color:var(--ty-text-secondary)">AI浏览器</div>
+      </div>
+      <button class="account-btn" id="mockAccountBtn">程序员阿江-Relakkes</button>
+    </aside>
+    <main>
+      <h1 style="margin:0">你好，我是千问</h1>
+      <div class="composer-box">
+        <textarea rows="2" placeholder="向千问提问"></textarea>
+        <button class="send-btn" id="mockSendBtn">↑</button>
+      </div>
+    </main>
+  </div>
+
+  <div class="popover-menu" id="mockPopover" role="menu">
+    <button type="button">通用设置</button>
+    <button type="button">浅色模式</button>
+    <button type="button">退出登录</button>
+  </div>
+
+  <script>
+    // Faithful MV3 chrome.* API shim pointing directly at /extension/ over same-origin local server
+    const _store = {};
+    const _storageListeners = [];
+    window.chrome = {
+      runtime: {
+        getURL: (p) => '/extension/' + String(p || '').replace(/^\/+/, ''),
+        onMessage: { addListener: () => {} },
+        sendMessage: () => Promise.resolve()
+      },
+      storage: {
+        local: {
+          get: (keys, cb) => {
+            const out = {};
+            const list = Array.isArray(keys) ? keys : (typeof keys === 'string' ? [keys] : Object.keys(_store));
+            list.forEach(k => { if (k in _store) out[k] = _store[k]; });
+            if (cb) cb(out);
+            return Promise.resolve(out);
+          },
+          set: (obj, cb) => {
+            Object.assign(_store, obj);
+            if (cb) cb();
+            return Promise.resolve();
+          }
+        },
+        onChanged: { addListener: (fn) => _storageListeners.push(fn) }
+      }
+    };
+    document.getElementById('mockAccountBtn').addEventListener('click', () => {
+      document.getElementById('mockPopover').classList.toggle('open');
+    });
+  </script>
+  <script src="/extension/src/storage.js"></script>
+  <script src="/extension/src/mediaRegistry.js"></script>
+  <script src="/extension/src/tokenEngine.js"></script>
+  <script src="/extension/src/engines/introEngine.js"></script>
+  <script src="/extension/src/engines/ambientEngine.js"></script>
+  <script src="/extension/src/backdropLayer.js"></script>
+  <script src="/extension/src/settingsPanel.js"></script>
+  <script src="/extension/src/settingsHook.js"></script>
+  <script src="/extension/src/content.js"></script>
+</body>
+</html>

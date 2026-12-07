@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">千问大小姐换肤插件 · 三层抗升级架构流程</title>
+  <desc id="arch-desc">展示从把 GitHub 链接发给千问，到跨平台部署至独立用户目录、CDP 零侵入桌面注入与 MV3 语义变量覆盖、Shadow DOM 隔离渲染，再到 6 套内置皮肤与 DIY .qwskin.zip 永久保活的四步工作流。</desc>
+
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D1E"/>
+      <stop offset="55%" stop-color="#0E142B"/>
+      <stop offset="100%" stop-color="#131B38"/>
+    </linearGradient>
+    <linearGradient id="gold-stroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E5B969" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#E5B969" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#7BA3FF" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="card-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#182144" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#111732" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="arrow-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E5B969" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#E5B969" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas Background (safe on both GitHub Light & Dark themes) -->
+  <rect width="1200" height="360" rx="22" fill="url(#bg-grad)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="21.25" fill="none" stroke="#E5B969" stroke-opacity="0.24" stroke-width="1.5"/>
+
+  <!-- Subtle Project Motif: Celestial Astrolabe Arcs -->
+  <g fill="none" opacity="0.22">
+    <circle cx="1090" cy="40" r="190" stroke="#7BA3FF" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="1090" cy="40" r="135" stroke="#E5B969" stroke-width="1"/>
+    <circle cx="90" cy="340" r="150" stroke="#E5B969" stroke-width="1" stroke-dasharray="2 6"/>
+  </g>
+
+  <!-- Header Row -->
+  <g transform="translate(48 42)">
+    <text x="0" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="2.4" fill="#E5B969">UPGRADE-SAFE ARCHITECTURE · 三层抗升级防线</text>
+    <text x="0" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#F4F6FF">不碰客户端签名，只覆写语义变量，千问升级不掉皮</text>
+    <line x1="0" y1="52" x2="1104" y2="52" stroke="url(#gold-stroke)" stroke-width="1"/>
+  </g>
+
+  <!-- 4 Stage Cards -->
+  <g transform="translate(48 118)">
+    <!-- Step 1 -->
+    <g>
+      <rect x="0" y="0" width="248" height="196" rx="14" fill="url(#card-grad)" stroke="#E5B969" stroke-opacity="0.26" stroke-width="1.2"/>
+      <rect x="18" y="18" width="54" height="24" rx="12" fill="#E5B969" fill-opacity="0.16" stroke="#E5B969" stroke-opacity="0.45"/>
+      <text x="45" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#E5B969">01</text>
+      <text x="18" y="72" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#F4F6FF">丢链接给千问</text>
+      <text x="18" y="100" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13.5" fill="#B9C4E2">直接发 GitHub 仓库链接</text>
+      <text x="18" y="121" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13.5" fill="#B9C4E2">千问读取 SKILL.md 协议</text>
+      <rect x="18" y="144" width="212" height="32" rx="8" fill="#0B1024" stroke="#7BA3FF" stroke-opacity="0.28"/>
+      <text x="30" y="165" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#8FB4FF">SKILL.md · AGENTS.md</text>
+    </g>
+
+    <!-- Connector 1 -> 2 -->
+    <g transform="translate(254 98)">
+      <line x1="0" y1="0" x2="22" y2="0" stroke="url(#arrow-grad)" stroke-width="2"/>
+      <path d="M18 -5 L26 0 L18 5" fill="none" stroke="#E5B969" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Step 2 -->
+    <g transform="translate(286 0)">
+      <rect x="0" y="0" width="248" height="196" rx="14" fill="url(#card-grad)" stroke="#E5B969" stroke-opacity="0.26" stroke-width="1.2"/>
+      <rect x="18" y="18" width="54" height="24" rx="12" fill="#E5B969" fill-opacity="0.16" stroke="#E5B969" stroke-opacity="0.45"/>
+      <text x="45" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#E5B969">02</text>
+      <text x="18" y="72" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#F4F6FF">外置独立部署</text>
+      <text x="18" y="100" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13.5" fill="#B9C4E2">macOS / Win / Linux 全适配</text>
+      <text x="18" y="121" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13.5" fill="#B9C4E2">零侵入 CDP 引擎 · 不碰签名</text>
+      <rect x="18" y="144" width="212" height="32" rx="8" fill="#0B1024" stroke="#E5B969" stroke-opacity="0.32"/>
+      <text x="26" y="165" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#E5B969">cdp-daemon.mjs · extension</text>
+    </g>
+
+    <!-- Connector 2 -> 3 -->
+    <g transform="translate(540 98)">
+      <line x1="0" y1="0" x2="22" y2="0" stroke="url(#arrow-grad)" stroke-width="2"/>
+      <path d="M18 -5 L26 0 L18 5" fill="none" stroke="#E5B969" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Step 3 -->
+    <g transform="translate(572 0)">
+      <rect x="0" y="0" width="248" height="196" rx="14" fill="url(#card-grad)" stroke="#7BA3FF" stroke-opacity="0.42" stroke-width="1.3"/>
+      <rect x="18" y="18" width="54" height="24" rx="12" fill="#7BA3FF" fill-opacity="0.18" stroke="#7BA3FF" stroke-opacity="0.55"/>
+      <text x="45" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#9BB8FF">03</text>
+      <text x="18" y="72" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#F4F6FF">语义变量 + 隔离层</text>
+      <text x="18" y="100" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13.5" fill="#B9C4E2">零 Webpack Hash 类名依赖</text>
+      <text x="18" y="121" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13.5" fill="#B9C4E2">开场与设置中心全 Shadow DOM</text>
+      <rect x="18" y="144" width="212" height="32" rx="8" fill="#0B1024" stroke="#7BA3FF" stroke-opacity="0.38"/>
+      <text x="30" y="165" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#9BB8FF">--ty-* · Shadow DOM</text>
+    </g>
+
+    <!-- Connector 3 -> 4 -->
+    <g transform="translate(826 98)">
+      <line x1="0" y1="0" x2="22" y2="0" stroke="url(#arrow-grad)" stroke-width="2"/>
+      <path d="M18 -5 L26 0 L18 5" fill="none" stroke="#E5B969" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Step 4 -->
+    <g transform="translate(858 0)">
+      <rect x="0" y="0" width="246" height="196" rx="14" fill="url(#card-grad)" stroke="#6DF0A6" stroke-opacity="0.34" stroke-width="1.2"/>
+      <rect x="18" y="18" width="54" height="24" rx="12" fill="#6DF0A6" fill-opacity="0.15" stroke="#6DF0A6" stroke-opacity="0.5"/>
+      <text x="45" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#6DF0A6">04</text>
+      <text x="18" y="72" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#F4F6FF">6 套内置 &amp; DIY 导入</text>
+      <text x="18" y="100" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13.5" fill="#B9C4E2">01~06 全内置 + .qwskin.zip</text>
+      <text x="18" y="121" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13.5" fill="#B9C4E2">⌘⇧K 调设置 · ⌘⇧0 秒退原版</text>
+      <rect x="18" y="144" width="210" height="32" rx="8" fill="#0B1024" stroke="#6DF0A6" stroke-opacity="0.36"/>
+      <text x="26" y="165" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#6DF0A6">WCAG AA · .qwskin.zip</text>
+    </g>
+  </g>
+</svg>

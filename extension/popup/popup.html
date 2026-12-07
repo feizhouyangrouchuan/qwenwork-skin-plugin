@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>千问皮肤工坊</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="popup-header">
+        <div class="brand">
+          <span class="brand-crest" aria-hidden="true">✦</span>
+          <div class="brand-copy">
+            <h1>千问皮肤工坊</h1>
+            <p>Qwen Skin Studio</p>
+          </div>
+        </div>
+        <kbd class="shortcut-chip" title="打开完整皮肤设置面板">⌘⇧K</kbd>
+      </header>
+
+      <section class="skin-banner" id="skinBanner" aria-live="polite">
+        <div class="skin-banner-top">
+          <span class="status-dot" id="statusDot"></span>
+          <span class="skin-status-label" id="statusLabel">当前启用</span>
+        </div>
+        <div class="skin-name" id="activeSkinName">01 青花星穹</div>
+        <div class="skin-subtitle" id="activeSkinSubtitle">蓝金国风 · 暗色旗舰</div>
+      </section>
+
+      <section class="toggle-list" aria-label="快捷视觉开关">
+        <label class="toggle-row">
+          <span class="toggle-meta">
+            <strong>皮肤总开关</strong>
+            <small>关闭后一键无痕回退原版千问</small>
+          </span>
+          <span class="switch">
+            <input type="checkbox" id="optEnabled" />
+            <span class="slider"></span>
+          </span>
+        </label>
+
+        <label class="toggle-row">
+          <span class="toggle-meta">
+            <strong>开场动画</strong>
+            <small>打开千问时播放全屏粒子聚像</small>
+          </span>
+          <span class="switch">
+            <input type="checkbox" id="optIntro" />
+            <span class="slider"></span>
+          </span>
+        </label>
+
+        <label class="toggle-row">
+          <span class="toggle-meta">
+            <strong>点击鼠标动效</strong>
+            <small>点击页面时触发星光涟漪与爆发</small>
+          </span>
+          <span class="switch">
+            <input type="checkbox" id="optClickEffects" />
+            <span class="slider"></span>
+          </span>
+        </label>
+
+        <label class="toggle-row">
+          <span class="toggle-meta">
+            <strong>粒子微效</strong>
+            <small>背景环境星尘与柔和光标拖尾</small>
+          </span>
+          <span class="switch">
+            <input type="checkbox" id="optParticles" />
+            <span class="slider"></span>
+          </span>
+        </label>
+      </section>
+
+      <section class="actions">
+        <button type="button" class="btn btn-primary" id="btnOpenSettings">
+          打开完整皮肤设置面板
+        </button>
+        <button type="button" class="btn btn-secondary" id="btnPlayIntro">
+          ▶ 全屏试播开场动画
+        </button>
+      </section>
+
+      <p class="notice" id="notice" role="status" aria-live="polite"></p>
+
+      <footer class="popup-footer">
+        <span>快捷键：<kbd>⌘⇧K</kbd> 设置 · <kbd>⌘⇧0</kbd> 一键回退原版</span>
+      </footer>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

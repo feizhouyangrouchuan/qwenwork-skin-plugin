@@ -1,0 +1,18 @@
+# macOS / OS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Node / temporary artifacts
+node_modules/
+*.log
+npm-debug.log*
+tmp/
+scratch/
+.cache/
+
+# Raw source assets & personal reference screenshots (keep repo lean & private-safe)
+assets/official_raw/
+assets/reference/
+__pycache__/

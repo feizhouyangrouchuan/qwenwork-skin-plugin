@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>千问大小姐 · 皮肤选型室</title>
+  <link rel="preload" as="image" href="../assets/themes/mascot-fullbody.png" />
+  <link rel="preload" as="image" href="../assets/themes/theme-01-porcelain-starlight.jpg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- SVG symbol sprite: line icons that match Qianwen desktop -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="qwLogoA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b8cff"/><stop offset="1" stop-color="#4b5cf0"/></linearGradient>
+      <linearGradient id="qwLogoB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4656f0"/><stop offset="1" stop-color="#2f3fd6"/></linearGradient>
+      <linearGradient id="qwLogoC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3341d8"/><stop offset="1" stop-color="#1f2bb0"/></linearGradient>
+    </defs>
+    <symbol id="i-search" viewBox="0 0 20 20"><circle cx="9" cy="9" r="5.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M13.3 13.3 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-sidebar" viewBox="0 0 20 20"><rect x="2.8" y="3.6" width="14.4" height="12.8" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7.6 3.8v12.4M5 8.6l1.2 1.4L5 11.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 20 20"><path d="M10 4.2v11.6M4.2 10h11.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-chat-dash" viewBox="0 0 20 20"><path d="M4 5.8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9.5L6.5 16.4v-2.6H6a2 2 0 0 1-2-2z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2.4 1.8"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 20 20"><path d="M5 8.5v3M8.3 6v8M11.7 4.5v11M15 8v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 20 20"><rect x="3.4" y="4.6" width="9.6" height="9.6" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.45"/><path d="M7.4 14.4v.6a1.8 1.8 0 0 0 1.8 1.8h5.6a1.8 1.8 0 0 0 1.8-1.8V9.4a1.8 1.8 0 0 0-1.8-1.8h-.8" fill="none" stroke="currentColor" stroke-width="1.45"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 20 20"><circle cx="10" cy="10" r="6.9" fill="none" stroke="currentColor" stroke-width="1.45"/><path d="m12.7 7.3-1.6 3.8-3.8 1.6 1.6-3.8z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/></symbol>
+    <symbol id="i-create" viewBox="0 0 20 20"><path d="M10.5 3.8H6a2.2 2.2 0 0 0-2.2 2.2v8A2.2 2.2 0 0 0 6 16.2h8a2.2 2.2 0 0 0 2.2-2.2V9.6" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/><path d="M7 13l2-2.6 1.7 1.6 1.8-2.2" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.2 3v3.6M13.4 4.8H17" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 20 20"><circle cx="10" cy="10" r="6.8" fill="none" stroke="currentColor" stroke-width="1.45"/><path d="M10 6.4V10l2.4 1.6" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 20 20"><path d="M10 3.2v13.6M4.1 6.6l11.8 6.8M4.1 13.4l11.8-6.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-link" viewBox="0 0 20 20"><path d="m8.4 11.6 3.2-3.2M6.6 9.4 4.9 11.1a2.6 2.6 0 0 0 3.7 3.7l1.7-1.7m.4-6.6 1.7-1.7a2.6 2.6 0 0 1 3.7 3.7l-1.7 1.7" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="9.6" rx="2" fill="none" stroke="currentColor" stroke-width="1.45"/><path d="M7.4 16.6h5.2M10 13.6v3" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 20 20"><path d="M11.2 2.8 5.4 11h4.2l-.8 6.2L14.6 9h-4.2z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 16 16"><path d="m4.5 6.2 3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-video" viewBox="0 0 20 20"><rect x="3.4" y="4.2" width="13.2" height="11.6" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.45"/><path d="M8.6 7.6v4.8l3.8-2.4z" fill="currentColor"/></symbol>
+    <symbol id="i-ppt" viewBox="0 0 20 20"><rect x="3.2" y="3.8" width="13.6" height="9.4" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.45"/><path d="M10 13.2v3M7.4 16.4h5.2M6.6 10l2-2 1.6 1.4 2.6-2.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-image" viewBox="0 0 20 20"><path d="M11 3.8H5.8a2 2 0 0 0-2 2v8.4a2 2 0 0 0 2 2h8.4a2 2 0 0 0 2-2V9" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/><path d="m4.2 14 3.6-3.6 2.6 2.4 1.8-1.6 3.6 3" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/><path d="m14.6 2.8.6 1.6 1.6.6-1.6.6-.6 1.6-.6-1.6-1.6-.6 1.6-.6z" fill="currentColor"/></symbol>
+    <symbol id="i-more" viewBox="0 0 20 20"><path d="M4 6h12M4 10h8M4 14h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 20 20"><rect x="7.2" y="3" width="5.6" height="9" rx="2.8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4.8 9.6a5.2 5.2 0 0 0 10.4 0M10 14.8v2.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-up" viewBox="0 0 20 20"><path d="M10 15.4V4.8M5.6 9.2 10 4.8l4.4 4.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-api" viewBox="0 0 20 20"><path d="M10 2.8 16.2 6.4v7.2L10 17.2 3.8 13.6V6.4z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="m8.4 8.2-1.8 1.8 1.8 1.8m3.2-3.6 1.8 1.8-1.8 1.8" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-badge" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.45"/><path d="M8.6 7.4 10.2 6.4v7.2M8.6 13.6h3.2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 20 20"><rect x="3.2" y="3.6" width="13.6" height="12.8" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.45"/><path d="M10 3.8v12.4M10 10h6.6" stroke="currentColor" stroke-width="1.45"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 20 20"><circle cx="10" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.8v1.9M10 15.3v1.9M2.8 10h1.9M15.3 10h1.9M4.9 4.9l1.35 1.35M13.75 13.75l1.35 1.35M15.1 4.9l-1.35 1.35M6.25 13.75 4.9 15.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 20 20"><path d="M6.5 4.6v10.8L15.4 10z" fill="currentColor"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 20 20"><path d="M4 6h7m4 0h1M4 14h2m4 0h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="13" cy="6" r="1.9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="14" r="1.9" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 20 20"><rect x="3.4" y="3.4" width="5.6" height="5.6" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.45"/><rect x="11" y="3.4" width="5.6" height="5.6" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.45"/><rect x="3.4" y="11" width="5.6" height="5.6" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.45"/><rect x="11" y="11" width="5.6" height="5.6" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.45"/></symbol>
+    <symbol id="i-close" viewBox="0 0 20 20"><path d="m5.5 5.5 9 9m0-9-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-at" viewBox="0 0 20 20"><circle cx="10" cy="10" r="2.8" fill="none" stroke="currentColor" stroke-width="1.45"/><path d="M12.8 10v1.2a2 2 0 0 0 4 0V10a6.8 6.8 0 1 0-2.6 5.4" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 20 20"><path d="M3.4 6.2a1.8 1.8 0 0 1 1.8-1.8h3l1.6 1.8h5a1.8 1.8 0 0 1 1.8 1.8v6.2a1.8 1.8 0 0 1-1.8 1.8H5.2a1.8 1.8 0 0 1-1.8-1.8z" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round"/></symbol>
+    <symbol id="i-qwen" viewBox="0 0 32 32">
+      <path d="M4.7 9.5 16 3l11.3 6.5L16 16z" fill="url(#qwLogoA)"/>
+      <path d="M27.3 9.5v13L16 29V16z" fill="url(#qwLogoB)"/>
+      <path d="M4.7 9.5 16 16v13L4.7 22.5z" fill="url(#qwLogoC)"/>
+      <path d="m16 11.4 4.1 7.1h-8.2z" fill="#fff"/>
+    </symbol>
+  </svg>
+
+  <div class="studio">
+    <!-- ================= Studio bar (quiet gallery chrome) ================= -->
+    <header class="studio-bar">
+      <div class="studio-brand">
+        <span class="studio-mark" aria-hidden="true"><svg width="18" height="18"><use href="#i-qwen"/></svg></span>
+        <div class="studio-brand-text">
+          <strong>LADY QWEN</strong>
+          <span>皮肤选型室</span>
+        </div>
+      </div>
+
+      <nav class="skin-rail" id="skinRail" aria-label="皮肤方案"></nav>
+
+      <div class="studio-actions">
+        <button type="button" class="sbtn sbtn-play" id="btnReplayIntro" title="重播开场动画 (R)">
+          <svg width="12" height="12"><use href="#i-play"/></svg><span>开场</span>
+        </button>
+        <span class="studio-sep" aria-hidden="true"></span>
+        <button type="button" class="sbtn icon" id="btnOpenSettings" title="外观与皮肤设置 (⌘⇧K)"><svg width="16" height="16"><use href="#i-gear"/></svg></button>
+        <button type="button" class="sbtn icon" id="btnToggleDrawer" title="实时调参"><svg width="16" height="16"><use href="#i-sliders"/></svg></button>
+        <button type="button" class="sbtn icon" id="btnToggleGallery" title="6 套总览 (G)"><svg width="16" height="16"><use href="#i-grid"/></svg></button>
+      </div>
+    </header>
+
+    <main class="studio-main">
+      <div class="stage" id="stage">
+        <div class="stage-bleed" id="stageBleed" aria-hidden="true"></div>
+        <div class="stage-grain" aria-hidden="true"></div>
+
+        <div class="stage-frame">
+          <!-- ================= 1:1 千问桌面端 ================= -->
+          <section class="qwen-window" id="qwenWindow" data-skin="porcelain-starlight" data-ground="dark" data-mode="daily" aria-label="千问桌面端皮肤预览">
+
+            <!-- Layered 2.5D scene -->
+            <div class="qw-scene" aria-hidden="true">
+              <div class="qw-layer qw-layer-bg"><img class="qw-wallpaper" id="qwWallpaper" alt="" /></div>
+              <div class="qw-layer qw-layer-atmos"><i class="atmos atmos-1"></i><i class="atmos atmos-2"></i><i class="atmos atmos-3"></i></div>
+              <div class="qw-layer qw-layer-figure hidden" id="qwFigure"><img id="qwFigureImg" alt="" /><i class="qw-figure-sheen"></i></div>
+              <div class="qw-sheen"></div>
+              <div class="qw-scrim"></div>
+              <div class="qw-texture"></div>
+              <canvas class="qw-canvas qw-canvas-under" id="qwAmbientUnder"></canvas>
+            </div>
+
+            <!-- ============ Sidebar ============ -->
+            <aside class="qw-sidebar" id="qwSidebar">
+              <div class="qw-sidebar-top">
+                <div class="mac-lights" aria-hidden="true"><i></i><i></i><i></i></div>
+                <div class="qw-sidebar-tools">
+                  <button type="button" class="qw-icon-btn" title="搜索"><svg width="17" height="17"><use href="#i-search"/></svg></button>
+                  <button type="button" class="qw-icon-btn" id="btnCollapseSidebar" title="收起侧边栏"><svg width="17" height="17"><use href="#i-sidebar"/></svg></button>
+                </div>
+              </div>
+
+              <div class="qw-brand">千问</div>
+
+              <div class="qw-seg" role="tablist" aria-label="模式切换">
+                <span class="qw-seg-ind" aria-hidden="true"></span>
+                <button type="button" class="qw-seg-btn active" data-mode="daily" role="tab">日常</button>
+                <button type="button" class="qw-seg-btn" data-mode="work" role="tab">工作</button>
+              </div>
+
+              <!-- 日常 -->
+              <nav class="qw-nav" id="navDaily">
+                <div class="qw-nav-row">
+                  <button type="button" class="qw-nav-item is-new active" data-nav="new">
+                    <svg width="17" height="17"><use href="#i-plus"/></svg><span>新对话</span>
+                  </button>
+                  <span class="qw-nav-tail">
+                    <button type="button" class="qw-icon-btn sm" title="临时对话"><svg width="16" height="16"><use href="#i-chat-dash"/></svg></button>
+                    <button type="button" class="qw-icon-btn sm" title="语音通话"><svg width="16" height="16"><use href="#i-wave"/></svg></button>
+                  </span>
+                </div>
+                <button type="button" class="qw-nav-item" data-nav="cloud" data-convo="skin-dev"><svg width="17" height="17"><use href="#i-cloud"/></svg><span>云空间</span></button>
+                <button type="button" class="qw-nav-item" data-nav="browser" data-convo="skin-dev"><svg width="17" height="17"><use href="#i-compass"/></svg><span>AI浏览器</span></button>
+                <button type="button" class="qw-nav-item" data-nav="create" data-convo="milktea"><svg width="17" height="17"><use href="#i-create"/></svg><span>千问创作</span></button>
+
+                <div class="qw-nav-label">对话分组</div>
+                <button type="button" class="qw-nav-item" data-nav="group" data-convo="skin-dev"><svg width="17" height="17"><use href="#i-plus"/></svg><span>新分组</span></button>
+                <div class="qw-nav-label">定时任务</div>
+                <button type="button" class="qw-nav-item" data-nav="cron" data-convo="skin-dev"><svg width="17" height="17"><use href="#i-plus"/></svg><span>新定时任务</span></button>
+                <div class="qw-nav-label">最近对话</div>
+                <button type="button" class="qw-nav-item is-hist" data-nav="h1" data-convo="skin-dev"><span>城中村工作室低成本改造方案</span></button>
+                <button type="button" class="qw-nav-item is-hist" data-nav="h2" data-convo="milktea"><span>城中村工作室低成本改造指南</span></button>
+                <button type="button" class="qw-nav-item is-hist" data-nav="h3" data-convo="skin-dev"><span>我上传了两张同一工作室不同角...</span></button>
+              </nav>
+
+              <!-- 工作 -->
+              <nav class="qw-nav hidden" id="navWork">
+                <div class="qw-nav-row">
+                  <button type="button" class="qw-nav-item is-new active" data-nav="new"><svg width="17" height="17"><use href="#i-plus"/></svg><span>新任务</span></button>
+                  <span class="qw-nav-tail"><button type="button" class="qw-icon-btn sm" title="语音"><svg width="16" height="16"><use href="#i-wave"/></svg></button></span>
+                </div>
+                <button type="button" class="qw-nav-item" data-nav="w-plan" data-convo="skin-dev"><svg width="17" height="17"><use href="#i-clock"/></svg><span>定时计划</span></button>
+                <button type="button" class="qw-nav-item" data-nav="w-skill" data-convo="skin-dev"><svg width="17" height="17"><use href="#i-spark"/></svg><span>技能</span></button>
+                <button type="button" class="qw-nav-item" data-nav="w-conn" data-convo="milktea"><svg width="17" height="17"><use href="#i-link"/></svg><span>连接</span></button>
+                <button type="button" class="qw-nav-item" data-nav="w-cloud" data-convo="skin-dev"><svg width="17" height="17"><use href="#i-monitor"/></svg><span>查看云端任务</span></button>
+                <div class="qw-nav-label">项目 <span>＋</span></div>
+                <button type="button" class="qw-nav-item is-hist" data-nav="p1" data-convo="skin-dev"><svg width="16" height="16"><use href="#i-folder"/></svg><span>千问大小姐皮肤插件</span></button>
+                <div class="qw-nav-label">任务 <span>＋</span></div>
+                <button type="button" class="qw-nav-item is-hist" data-nav="t1" data-convo="skin-dev"><span>抗升级换肤架构方案</span></button>
+                <button type="button" class="qw-nav-item is-hist" data-nav="t2" data-convo="milktea"><span>请全国人民喝奶茶 B站脚本</span></button>
+              </nav>
+
+              <div class="qw-user">
+                <button type="button" class="qw-user-pill" id="btnUserPill" title="账户与设置">
+                  <img src="../assets/themes/mascot-chibi.png" alt="" />
+                  <span>程序员阿江-Relakkes</span>
+                </button>
+                <button type="button" class="qw-icon-btn" id="btnInAppSettings" title="设置 · 外观与皮肤 (⌘⇧K)"><svg width="17" height="17"><use href="#i-gear"/></svg></button>
+              </div>
+            </aside>
+
+            <!-- ============ Main panel ============ -->
+            <div class="qw-main" id="qwMain">
+              <div class="qw-topbar">
+                <div class="qw-topbar-l">
+                  <button type="button" class="qw-icon-btn hidden" id="btnExpandSidebar" title="展开侧边栏"><svg width="17" height="17"><use href="#i-sidebar"/></svg></button>
+                  <button type="button" class="qw-model" id="qwModel"><span id="qwModelLabel">Qwen-快速</span><svg width="13" height="13"><use href="#i-chev"/></svg></button>
+                </div>
+                <div class="qw-topbar-r">
+                  <button type="button" class="qw-api"><svg width="16" height="16"><use href="#i-api"/></svg><span>API 服务</span></button>
+                  <button type="button" class="qw-icon-btn" title="通知"><svg width="17" height="17"><use href="#i-badge"/></svg></button>
+                  <button type="button" class="qw-icon-btn" id="btnTopbarSkin" title="外观与皮肤"><svg width="17" height="17"><use href="#i-layout"/></svg></button>
+                </div>
+              </div>
+
+              <div class="qw-content">
+                <!-- HERO -->
+                <div class="qw-hero" id="qwHero">
+                  <h1 class="qw-greet">
+                    <span class="qw-logo" aria-hidden="true"><svg width="34" height="34"><use href="#i-qwen"/></svg></span>
+                    <span id="qwGreetText">你好，我是千问</span>
+                  </h1>
+
+                  <div class="qw-composer" id="qwComposer" data-glow>
+                    <i class="qw-composer-deco" aria-hidden="true"></i>
+                    <textarea id="qwInput" class="qw-input" rows="2" placeholder="向千问提问" aria-label="向千问提问"></textarea>
+
+                    <div class="qw-tools" id="toolsDaily">
+                      <div class="qw-tools-l">
+                        <button type="button" class="qw-tool icon-only" title="添加"><svg width="18" height="18"><use href="#i-plus"/></svg></button>
+                        <button type="button" class="qw-tool"><svg width="16" height="16"><use href="#i-bolt"/></svg><span>快速</span><svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></button>
+                        <button type="button" class="qw-tool" id="btnToolWork"><svg width="16" height="16"><use href="#i-spark"/></svg><span>工作助理</span><em class="qw-tag">本地电脑</em></button>
+                        <button type="button" class="qw-tool t-opt" data-quick="用千问大小姐主题生成一段 10 秒二次元开场视频"><svg width="16" height="16"><use href="#i-video"/></svg><span>AI生视频</span></button>
+                        <button type="button" class="qw-tool t-opt" data-quick="帮我做一份「千问大小姐换肤插件」设计评审 PPT"><svg width="16" height="16"><use href="#i-ppt"/></svg><span>PPT创作</span></button>
+                        <button type="button" class="qw-tool t-opt" data-quick="生成一张青花国风千问大小姐 4K 桌面壁纸"><svg width="16" height="16"><use href="#i-image"/></svg><span>AI生图</span></button>
+                        <button type="button" class="qw-tool t-opt"><svg width="16" height="16"><use href="#i-more"/></svg><span>更多</span></button>
+                      </div>
+                      <div class="qw-tools-r">
+                        <button type="button" class="qw-mic" title="语音输入"><svg width="16" height="16"><use href="#i-mic"/></svg></button>
+                        <button type="button" class="qw-send" id="btnSend" title="发送 (Enter)" data-magnetic="0.3"><svg width="16" height="16"><use href="#i-up"/></svg></button>
+                      </div>
+                    </div>
+
+                    <div class="qw-tools hidden" id="toolsWork">
+                      <div class="qw-tools-l">
+                        <button type="button" class="qw-tool icon-only"><svg width="18" height="18"><use href="#i-plus"/></svg></button>
+                        <button type="button" class="qw-tool"><svg width="16" height="16"><use href="#i-at"/></svg><span>连接</span><svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></button>
+                        <button type="button" class="qw-tool"><svg width="16" height="16"><use href="#i-spark"/></svg><span>技能</span><svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></button>
+                      </div>
+                      <div class="qw-tools-r">
+                        <button type="button" class="qw-tool"><span>全部访问</span><svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></button>
+                        <button type="button" class="qw-tool"><span>Qwen4-Max</span><svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></button>
+                        <button type="button" class="qw-mic" title="语音输入"><svg width="16" height="16"><use href="#i-mic"/></svg></button>
+                        <button type="button" class="qw-send" id="btnSendWork" title="发送任务" data-magnetic="0.3"><svg width="16" height="16"><use href="#i-up"/></svg></button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="qw-promo" id="qwPromo" data-glow>
+                    <span class="qw-promo-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span>
+                    <div class="qw-promo-art" aria-hidden="true">
+                      <span class="chip a"><b></b>技能专家套件 <em>10+</em></span>
+                      <span class="chip b"><b></b>专业数据连接器</span>
+                    </div>
+                    <div class="qw-promo-copy">
+                      <strong>工作任务就交给千问工作助理</strong>
+                      <span>专业技能搭配行业数据连接器，助理选的好，当然下班早</span>
+                    </div>
+                    <button type="button" class="qw-promo-cta" id="btnPromoCta" data-magnetic="0.18">立即体验</button>
+                  </div>
+
+                  <div class="qw-work-row hidden" id="qwWorkRow">
+                    <button type="button" class="qw-chip" data-convo="skin-dev"><svg width="15" height="15"><use href="#i-folder"/></svg>选择工作项目 · qwen-skin-plugin<svg width="12" height="12"><use href="#i-chev"/></svg></button>
+                    <button type="button" class="qw-chip" data-convo="milktea">测试对话态 · 奶茶梗脚本</button>
+                  </div>
+                </div>
+
+                <!-- CHAT -->
+                <div class="qw-chat hidden" id="qwChat">
+                  <div class="qw-chat-scroll" id="qwChatScroll"><div class="qw-chat-col" id="qwChatCol"></div></div>
+                  <div class="qw-composer qw-composer-chat" data-glow>
+                    <i class="qw-composer-deco" aria-hidden="true"></i>
+                    <textarea id="qwChatInput" class="qw-input" rows="1" placeholder="向千问提问" aria-label="继续提问"></textarea>
+                    <div class="qw-tools">
+                      <div class="qw-tools-l">
+                        <button type="button" class="qw-tool icon-only" title="添加"><svg width="18" height="18"><use href="#i-plus"/></svg></button>
+                        <button type="button" class="qw-tool"><svg width="16" height="16"><use href="#i-bolt"/></svg><span>快速</span><svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></button>
+                        <button type="button" class="qw-tool" id="btnBackHome"><span>回到主页</span></button>
+                      </div>
+                      <div class="qw-tools-r">
+                        <button type="button" class="qw-mic" title="语音输入"><svg width="16" height="16"><use href="#i-mic"/></svg></button>
+                        <button type="button" class="qw-send" id="btnChatSend" title="发送" data-magnetic="0.3"><svg width="16" height="16"><use href="#i-up"/></svg></button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="qw-foot" id="qwFoot">
+                  <button type="button" class="qw-foot-pill"><svg width="14" height="14"><use href="#i-mic"/></svg><span id="qwFootText">试试千问语音输入法</span></button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Companion pendant (optional) -->
+            <div class="qw-mascot hidden" id="qwMascot" title="和千问大小姐打个招呼">
+              <div class="qw-mascot-bubble" id="qwMascotBubble"></div>
+              <div class="qw-mascot-body"><img id="qwMascotImg" src="../assets/themes/mascot-chibi.png" alt="千问大小姐挂件" /><i class="qw-mascot-sheen"></i></div>
+              <i class="qw-mascot-shadow"></i>
+            </div>
+
+            <canvas class="qw-canvas qw-canvas-over" id="qwAmbientOver" aria-hidden="true"></canvas>
+
+            <!-- ============ Native settings: 外观与皮肤 ============ -->
+            <div class="qw-modal" id="qwSettings" role="dialog" aria-modal="true" aria-label="千问设置">
+              <div class="qw-modal-card">
+                <nav class="qw-modal-nav">
+                  <h3>设置</h3>
+                  <button type="button" class="qw-modal-tab">通用</button>
+                  <button type="button" class="qw-modal-tab active">外观与皮肤</button>
+                  <button type="button" class="qw-modal-tab">模型与连接</button>
+                  <button type="button" class="qw-modal-tab">快捷键</button>
+                  <button type="button" class="qw-modal-tab">关于</button>
+                  <div class="qw-modal-foot">LADY QWEN SKIN · v0.3<br/>语义 Token 抗升级模式</div>
+                </nav>
+                <div class="qw-modal-body">
+                  <header class="qw-modal-head">
+                    <div><h4>外观与皮肤</h4><p>皮肤只覆写 <code>--ty-*</code> 语义变量与独立视觉层，千问升级后自动保活</p></div>
+                    <button type="button" class="qw-icon-btn" id="btnCloseSettings" title="关闭 (Esc)"><svg width="16" height="16"><use href="#i-close"/></svg></button>
+                  </header>
+
+                  <section class="qw-set-sec">
+                    <div class="qw-set-title">已安装皮肤</div>
+                    <div class="qw-skin-grid" id="settingsSkinGrid"></div>
+                  </section>
+
+                  <section class="qw-set-sec">
+                    <div class="qw-set-title">开场动画</div>
+                    <div class="qw-set-row">
+                      <div><strong>启动千问时播放主题开场</strong><small>代码描线 → 粒子聚像 → 光波绽放，约 3.6 秒，点击或 Esc 跳过</small></div>
+                      <div class="qw-set-ctl"><button type="button" class="qw-btn-ghost" id="btnTestIntro"><svg width="11" height="11"><use href="#i-play"/></svg>试播</button><label class="qw-switch"><input type="checkbox" id="optIntro" checked /><i></i></label></div>
+                    </div>
+                    <div class="qw-set-row">
+                      <div><strong>切换皮肤时自动播放</strong><small>关闭后可在顶部「开场」按钮手动重播</small></div>
+                      <label class="qw-switch"><input type="checkbox" id="optIntroOnSwitch" checked /><i></i></label>
+                    </div>
+                  </section>
+
+                  <section class="qw-set-sec">
+                    <div class="qw-set-title">动态与陪伴</div>
+                    <div class="qw-set-row">
+                      <div><strong>主题粒子与光标拖尾</strong><small>星尘 / 珍珠 / 光雨 / 樱瓣 / 金箔 / 萤火，随鼠标扰动</small></div>
+                      <label class="qw-switch"><input type="checkbox" id="optParticles" checked /><i></i></label>
+                    </div>
+                    <div class="qw-set-row">
+                      <div><strong>2.5D 景深视差与呼吸</strong><small>壁纸 / 氛围光 / 立绘分层随鼠标微动</small></div>
+                      <label class="qw-switch"><input type="checkbox" id="optParallax" checked /><i></i></label>
+                    </div>
+                    <div class="qw-set-row">
+                      <div><strong>立绘陪伴挂件</strong><small>官方透明立绘 · 呼吸 · 流光 · 点击互动</small></div>
+                      <div class="qw-seg-mini" id="optMascotSeg">
+                        <button type="button" data-mascot="none">隐藏</button>
+                        <button type="button" data-mascot="chibi">Q 版</button>
+                        <button type="button" data-mascot="fullbody">正比</button>
+                      </div>
+                    </div>
+                  </section>
+
+                  <section class="qw-set-sec">
+                    <div class="qw-set-title">扩展</div>
+                    <label class="qw-import" id="importDrop">
+                      <input type="file" id="importFile" accept=".zip,.qwskin,.json,application/json" hidden />
+                      <svg width="18" height="18"><use href="#i-plus"/></svg>
+                      <div><strong>导入皮肤包</strong><small>拖入或选择 <code>.qwskin.zip</code> / <code>skin.json</code></small></div>
+                    </label>
+                  </section>
+                </div>
+              </div>
+            </div>
+
+            <!-- ============ Cinematic intro (engine-driven) ============ -->
+            <div class="intro-root is-on is-booting" data-style="porcelain" data-ground="dark"></div>
+          </section>
+        </div>
+
+        <div class="stage-caption" id="stageCaption"></div>
+      </div>
+
+      <!-- ================= Live tuning drawer ================= -->
+      <aside class="drawer" id="drawer" aria-label="实时调参">
+        <div class="drawer-head">
+          <div><strong>实时调参</strong><span id="drawerSkinName">青花星穹</span></div>
+          <button type="button" class="sbtn icon" id="btnCloseDrawer" title="收起"><svg width="15" height="15"><use href="#i-close"/></svg></button>
+        </div>
+        <div class="drawer-scroll">
+          <section class="d-sec">
+            <div class="d-title"><span>壁纸与构图</span><button type="button" class="d-link" id="btnResetTuning">恢复默认</button></div>
+            <label class="d-range"><span>壁纸透明度<b id="vWpOpacity"></b></span><input type="range" id="rWpOpacity" min="10" max="100" /></label>
+            <label class="d-range"><span>壁纸景深模糊<b id="vWpBlur"></b></span><input type="range" id="rWpBlur" min="0" max="14" /></label>
+            <label class="d-range"><span>人物横向构图<b id="vWpPosX"></b></span><input type="range" id="rWpPosX" min="0" max="100" /></label>
+          </section>
+          <section class="d-sec">
+            <div class="d-title"><span>玻璃与阅读保护</span></div>
+            <label class="d-range"><span>毛玻璃通透度<b id="vSurface"></b></span><input type="range" id="rSurface" min="40" max="98" /></label>
+            <label class="d-range"><span>居中阅读柔雾<b id="vScrim"></b></span><input type="range" id="rScrim" min="0" max="100" /></label>
+          </section>
+          <section class="d-sec">
+            <div class="d-title"><span>强调色</span></div>
+            <div class="d-swatches" id="accentSwatches"></div>
+            <div class="d-title" style="margin-top:14px"><span>圆角气质</span></div>
+            <div class="d-seg" id="radiusSeg">
+              <button type="button" data-radius="sharp">机能直角</button>
+              <button type="button" data-radius="balanced">经典平衡</button>
+              <button type="button" data-radius="soft">柔和萌系</button>
+            </div>
+          </section>
+          <section class="d-sec">
+            <div class="d-title"><span>立绘挂件</span></div>
+            <div class="d-seg" id="mascotSeg">
+              <button type="button" data-mascot="none">隐藏</button>
+              <button type="button" data-mascot="chibi">Q 版</button>
+              <button type="button" data-mascot="fullbody">正比</button>
+            </div>
+            <label class="d-range"><span>挂件透明度<b id="vMascot"></b></span><input type="range" id="rMascot" min="20" max="100" /></label>
+          </section>
+          <section class="d-sec">
+            <div class="d-title"><span>WCAG AA 对比度质检</span></div>
+            <div class="d-contrast" id="contrastBox"></div>
+          </section>
+          <button type="button" class="d-export" id="btnExport">导出 skin.json</button>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- ================= 6-skin gallery ================= -->
+  <section class="gallery" id="gallery" aria-label="6 套皮肤总览">
+    <header class="gallery-head">
+      <div>
+        <span class="gallery-kicker">LADY QWEN · COLLECTION 01</span>
+        <h2>六套「千问大小姐」主题</h2>
+        <p>每一套都有独立的开场演出、粒子性格与材质工艺。悬停预览，点击沉浸试用。</p>
+      </div>
+      <button type="button" class="sbtn" id="btnCloseGallery"><svg width="14" height="14"><use href="#i-close"/></svg><span>返回</span></button>
+    </header>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./introEngine.js"></script>
+  <script src="./ambientEngine.js"></script>
+  <script src="./skins.js"></script>
+</body>
+</html>
